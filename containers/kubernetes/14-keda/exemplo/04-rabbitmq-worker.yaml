@@ -1,0 +1,78 @@
+# Worker de fila com RabbitMQ: escala de 0 a 20 conforme o tamanho da fila "pedidos".
+# Pré-requisitos: RabbitMQ acessível no cluster e uma imagem de consumidor sua.
+#
+# O Secret abaixo é APENAS ILUSTRATIVO: em ambiente real crie-o por fora do Git
+# (kubectl create secret / External Secrets / Sealed Secrets).
+apiVersion: v1
+kind: Secret
+metadata:
+  name: rabbitmq-secret
+  namespace: keda-demo
+type: Opaque
+stringData:
+  host: amqp://usuario:TROQUE-ME@rabbitmq.mensageria.svc.cluster.local:5672/
+---
+apiVersion: keda.sh/v1alpha1
+kind: TriggerAuthentication
+metadata:
+  name: rabbitmq-auth
+  namespace: keda-demo
+spec:
+  secretTargetRef:
+    - parameter: host           # o scaler espera o parâmetro "host" (URL AMQP com credenciais)
+      name: rabbitmq-secret
+      key: host
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: worker-pedidos
+  namespace: keda-demo
+spec:
+  selector:
+    matchLabels:
+      app: worker-pedidos
+  template:
+    metadata:
+      labels:
+        app: worker-pedidos
+    spec:
+      # Tempo máximo para terminar a mensagem em andamento ao receber SIGTERM (scale down)
+      terminationGracePeriodSeconds: 120
+      containers:
+        - name: worker
+          image: minha-org/worker-pedidos:1.0.0     # SUBSTITUA pela imagem do seu consumidor
+          resources:
+            requests: { cpu: 100m, memory: 128Mi }
+            limits:   { memory: 256Mi }
+---
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: worker-pedidos
+  namespace: keda-demo
+spec:
+  scaleTargetRef:
+    name: worker-pedidos
+  pollingInterval: 30
+  cooldownPeriod: 300
+  minReplicaCount: 0            # scale to zero quando a fila esvazia
+  maxReplicaCount: 20           # teto pensado na capacidade do banco/downstream
+  fallback:                     # se o RabbitMQ ficar inacessível, mantém 2 réplicas
+    failureThreshold: 3
+    replicas: 2
+  advanced:
+    horizontalPodAutoscalerConfig:
+      behavior:
+        scaleDown:
+          stabilizationWindowSeconds: 300
+  triggers:
+    - type: rabbitmq
+      metadata:
+        protocol: amqp
+        queueName: pedidos
+        mode: QueueLength
+        value: "20"             # alvo: 20 mensagens por réplica
+        activationValue: "5"    # só acorda (0 -> 1) com mais de 5 mensagens
+      authenticationRef:
+        name: rabbitmq-auth

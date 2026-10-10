@@ -1,0 +1,37 @@
+# Um Job por mensagem: ideal para tarefas longas e finitas (ex.: transcodificar vídeo).
+# O Job deve consumir UMA mensagem, processar e terminar (senão o KEDA vê a fila cheia e cria mais Jobs).
+apiVersion: keda.sh/v1alpha1
+kind: ScaledJob
+metadata:
+  name: transcodifica-video
+  namespace: keda-demo
+spec:
+  jobTargetRef:
+    parallelism: 1
+    completions: 1
+    backoffLimit: 2
+    activeDeadlineSeconds: 3600
+    template:
+      spec:
+        restartPolicy: Never
+        containers:
+          - name: worker
+            image: minha-org/transcoder:1.4.0        # SUBSTITUA
+            resources:
+              requests: { cpu: 500m, memory: 512Mi }
+              limits:   { memory: 1Gi }
+  pollingInterval: 30
+  maxReplicaCount: 10                     # no máximo 10 Jobs simultâneos
+  successfulJobsHistoryLimit: 5
+  failedJobsHistoryLimit: 5
+  scalingStrategy:
+    strategy: accurate
+  triggers:
+    - type: rabbitmq
+      metadata:
+        protocol: amqp
+        queueName: videos
+        mode: QueueLength
+        value: "1"                        # 1 Job por mensagem
+      authenticationRef:
+        name: rabbitmq-auth

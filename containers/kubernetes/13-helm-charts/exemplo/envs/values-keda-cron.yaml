@@ -1,0 +1,21 @@
+# Camada ADICIONAL de values (use junto com values-<env>.yaml): troca o HPA por KEDA.
+# Exemplo: horário comercial com 5 réplicas; fora dele, o mínimo de keda.minReplicaCount.
+# Uso:  helm upgrade --install web-app web-app -n hml -f envs/values-hml.yaml -f envs/values-keda-cron.yaml
+autoscaling:
+  enabled: false
+
+keda:
+  enabled: true
+  minReplicaCount: 1
+  maxReplicaCount: 6
+  triggers:
+    - type: cron
+      metadata:
+        timezone: America/Sao_Paulo
+        start: "0 8 * * 1-5"
+        end: "0 19 * * 1-5"
+        desiredReplicas: "5"
+    - type: cpu
+      metricType: Utilization
+      metadata:
+        value: "70"

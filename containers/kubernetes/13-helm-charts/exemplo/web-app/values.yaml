@@ -1,0 +1,127 @@
+# values.yaml = valores PADRÃO do chart.
+# Regra de ouro: os defaults devem ser seguros e funcionar em qualquer ambiente.
+# Diferenças de ambiente ficam em ../envs/values-<ambiente>.yaml
+
+replicaCount: 1
+
+image:
+  repository: nginxinc/nginx-unprivileged
+  # vazio => usa .Chart.AppVersion. Em produção, fixe a tag (ou digest) explicitamente.
+  tag: ""
+  # vazio => o Helm não define digest. Se informado, tem precedência sobre a tag.
+  digest: ""
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []   # ex.: [{name: regcred}]
+
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: true
+  automount: false      # a aplicação não precisa falar com a API do Kubernetes
+  annotations: {}
+  name: ""
+
+podAnnotations: {}
+podLabels: {}
+
+# Porta em que o container escuta (nginx-unprivileged usa 8080)
+containerPort: 8080
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enabled: false
+  className: ""
+  annotations: {}
+  hosts:
+    - host: web-app.local
+      paths:
+        - path: /
+          pathType: Prefix
+  tls: []
+  # - secretName: web-app-tls
+  #   hosts: [web-app.local]
+
+# Variáveis de ambiente simples (NÃO sensíveis) => viram um ConfigMap
+config: {}
+#  LOG_LEVEL: info
+
+# Segredos: NUNCA coloque valores aqui. Aponte para um Secret criado fora do chart
+# (kubectl, External Secrets, Sealed Secrets, Vault...).
+existingSecret: ""
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    memory: 128Mi
+
+livenessProbe:
+  httpGet:
+    path: /
+    port: http
+  initialDelaySeconds: 5
+  periodSeconds: 10
+
+readinessProbe:
+  httpGet:
+    path: /
+    port: http
+  initialDelaySeconds: 2
+  periodSeconds: 5
+
+startupProbe: {}
+
+strategy:
+  type: RollingUpdate
+  rollingUpdate:
+    maxSurge: 1
+    maxUnavailable: 0
+
+podSecurityContext:
+  runAsNonRoot: true
+  runAsUser: 101
+  seccompProfile:
+    type: RuntimeDefault
+
+securityContext:
+  allowPrivilegeEscalation: false
+  readOnlyRootFilesystem: true
+  capabilities:
+    drop: ["ALL"]
+
+# HPA nativo (baseado em CPU/memória). Não use junto com keda.enabled.
+autoscaling:
+  enabled: false
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 70
+
+# KEDA (módulo 14). Exige o KEDA instalado no cluster. Não use junto com autoscaling.enabled.
+keda:
+  enabled: false
+  minReplicaCount: 2
+  maxReplicaCount: 10
+  pollingInterval: 30
+  cooldownPeriod: 300
+  # lista de triggers no formato nativo do KEDA
+  triggers: []
+  #  - type: cpu
+  #    metricType: Utilization
+  #    metadata:
+  #      value: "70"
+
+# PodDisruptionBudget: protege contra drain/upgrade de nodes derrubando todas as réplicas
+pdb:
+  enabled: false
+  minAvailable: 1
+
+nodeSelector: {}
+tolerations: []
+affinity: {}
+topologySpreadConstraints: []

@@ -1,0 +1,19 @@
+{{ include "web-app.fullname" . }} instalado (release: {{ .Release.Name }}, namespace: {{ .Release.Namespace }}).
+
+Versão do chart: {{ .Chart.Version }}  |  Imagem: {{ include "web-app.image" . }}
+
+Para acessar a aplicação:
+{{- if .Values.ingress.enabled }}
+{{- range .Values.ingress.hosts }}
+  http{{ if $.Values.ingress.tls }}s{{ end }}://{{ .host }}
+{{- end }}
+{{- else if eq .Values.service.type "ClusterIP" }}
+  kubectl -n {{ .Release.Namespace }} port-forward svc/{{ include "web-app.fullname" . }} 8080:{{ .Values.service.port }}
+  curl http://localhost:8080
+{{- else if eq .Values.service.type "NodePort" }}
+  kubectl -n {{ .Release.Namespace }} get svc {{ include "web-app.fullname" . }}   # veja a NodePort
+{{- else }}
+  kubectl -n {{ .Release.Namespace }} get svc {{ include "web-app.fullname" . }} -w   # aguarde o EXTERNAL-IP
+{{- end }}
+
+Teste do release:  helm test {{ .Release.Name }} -n {{ .Release.Namespace }}

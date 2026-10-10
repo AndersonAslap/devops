@@ -1,0 +1,14 @@
+apiVersion: v2
+name: web-app
+description: Chart de exemplo (estudos) para uma aplicação web stateless, pronto para ambientes não produtivos e produtivos
+type: application
+# version = versão do CHART (muda quando templates/values mudam)
+version: 0.1.0
+# appVersion = versão da APLICAÇÃO (usada como tag da imagem quando image.tag está vazio)
+appVersion: "1.27-alpine"
+keywords:
+  - web
+  - exemplo
+  - estudos
+maintainers:
+  - name: Anderson Paiva

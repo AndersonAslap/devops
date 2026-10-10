@@ -1,0 +1,8 @@
+# Padrões ignorados ao empacotar (helm package)
+.git/
+.gitignore
+*.swp
+*.bak
+*.tmp
+.idea/
+.vscode/

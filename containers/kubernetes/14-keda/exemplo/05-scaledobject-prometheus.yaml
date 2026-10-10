@@ -1,0 +1,20 @@
+# Escala pela taxa de requisições (req/s) vista no Prometheus.
+# Requer um Prometheus acessível em serverAddress e a métrica http_requests_total.
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: demo-app-prometheus
+  namespace: keda-demo
+spec:
+  scaleTargetRef:
+    name: demo-app
+  minReplicaCount: 2            # serviço HTTP com SLA: nunca zero
+  maxReplicaCount: 10
+  triggers:
+    - type: prometheus
+      metricType: AverageValue
+      metadata:
+        serverAddress: http://prometheus-operated.monitoring.svc.cluster.local:9090
+        query: sum(rate(http_requests_total{namespace="keda-demo",app="demo-app"}[2m]))
+        threshold: "100"            # 100 req/s por réplica
+        activationThreshold: "5"

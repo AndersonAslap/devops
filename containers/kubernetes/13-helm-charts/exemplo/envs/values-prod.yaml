@@ -1,0 +1,71 @@
+# PRODUÇÃO: alta disponibilidade, versão fixa, recursos dimensionados, segredos externos.
+image:
+  # Fixe SEMPRE a versão; idealmente o digest, injetado pela pipeline:
+  #   --set image.digest=sha256:...
+  tag: "1.27.3-alpine"
+  pullPolicy: IfNotPresent
+
+config:
+  LOG_LEVEL: warn
+  ENVIRONMENT: prod
+
+# Segredo criado FORA do chart (External Secrets / Vault / Sealed Secrets)
+existingSecret: web-app-prod-secrets
+
+ingress:
+  enabled: true
+  className: nginx
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+  hosts:
+    - host: web-app.example.com
+      paths:
+        - path: /
+          pathType: Prefix
+  tls:
+    - secretName: web-app-tls
+      hosts: [web-app.example.com]
+
+resources:
+  requests:
+    cpu: 200m
+    memory: 128Mi
+  limits:
+    memory: 256Mi      # sem limite de CPU de propósito (evita throttling); veja docs
+
+autoscaling:
+  enabled: true
+  minReplicas: 3
+  maxReplicas: 10
+  targetCPUUtilizationPercentage: 65
+
+pdb:
+  enabled: true
+  minAvailable: 2
+
+startupProbe:
+  httpGet:
+    path: /
+    port: http
+  failureThreshold: 30
+  periodSeconds: 2
+
+# Espalha as réplicas entre zonas e nodes (resiliência a falha de AZ)
+topologySpreadConstraints:
+  - maxSkew: 1
+    topologyKey: topology.kubernetes.io/zone
+    whenUnsatisfiable: ScheduleAnyway
+    labelSelector:
+      matchLabels:
+        app.kubernetes.io/name: web-app
+        app.kubernetes.io/instance: web-app
+  - maxSkew: 1
+    topologyKey: kubernetes.io/hostname
+    whenUnsatisfiable: ScheduleAnyway
+    labelSelector:
+      matchLabels:
+        app.kubernetes.io/name: web-app
+        app.kubernetes.io/instance: web-app
+
+podLabels:
+  environment: prod

@@ -1,0 +1,25 @@
+# DEMO SEM DEPENDÊNCIAS EXTERNAS: demonstra scale to zero (0 <-> 3).
+# A expressão faz o trigger ficar ATIVO nos minutos PARES e INATIVO nos ímpares:
+#   start "*/2 * * * *"      => liga em minutos pares
+#   end   "1-59/2 * * * *"   => desliga em minutos ímpares
+# Resultado: a cada ~1 minuto o Deployment alterna entre 3 réplicas e 0 (após o cooldownPeriod).
+# Em uso real, use janelas de horário (ex.: start "0 8 * * 1-5", end "0 19 * * 1-5").
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: demo-app-cron
+  namespace: keda-demo
+spec:
+  scaleTargetRef:
+    name: demo-app
+  pollingInterval: 15
+  cooldownPeriod: 30            # curto só para o demo (em produção: 300+)
+  minReplicaCount: 0
+  maxReplicaCount: 3
+  triggers:
+    - type: cron
+      metadata:
+        timezone: America/Sao_Paulo
+        start: "*/2 * * * *"
+        end: "1-59/2 * * * *"
+        desiredReplicas: "3"

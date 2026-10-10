@@ -1,0 +1,31 @@
+# AMBIENTE NÃO PRODUTIVO (dev): barato, rápido de iterar, sem alta disponibilidade.
+replicaCount: 1
+
+image:
+  tag: "1.27-alpine"
+  pullPolicy: Always          # em dev, tags mutáveis são toleradas
+
+config:
+  LOG_LEVEL: debug
+  ENVIRONMENT: dev
+
+ingress:
+  enabled: true
+  className: nginx
+  hosts:
+    - host: web-app.dev.local
+      paths:
+        - path: /
+          pathType: Prefix
+
+resources:
+  requests:
+    cpu: 25m
+    memory: 32Mi
+  limits:
+    memory: 64Mi
+
+autoscaling:
+  enabled: false
+pdb:
+  enabled: false

@@ -1,0 +1,31 @@
+# Aplicação-alvo dos exemplos de CPU, cron e Prometheus.
+# Repare: NÃO há "replicas" aqui. Quem controla o número de réplicas é o KEDA/HPA;
+# declarar replicas faria o "kubectl apply" brigar com o autoscaler.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: demo-app
+  namespace: keda-demo
+  labels:
+    app: demo-app
+spec:
+  selector:
+    matchLabels:
+      app: demo-app
+  template:
+    metadata:
+      labels:
+        app: demo-app
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: web
+          image: nginxinc/nginx-unprivileged:1.27-alpine
+          ports:
+            - containerPort: 8080
+          resources:
+            requests:            # obrigatório para triggers cpu/memory
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              memory: 128Mi

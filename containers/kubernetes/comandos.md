@@ -32,6 +32,14 @@
 
 ---
 
+# Criar cluster com k3d
+
+```bash
+k3d cluster create meucluster --servers 3 --agents 3
+```
+
+---
+
 ## 1. Sintaxe geral
 
 ```text

@@ -1,0 +1,30 @@
+# Values do chart kedacore/keda para produção (confira as chaves com `helm show values kedacore/keda --version <VERSÃO>`).
+operator:
+  replicaCount: 2                  # ativo/standby (leader election)
+
+resources:
+  operator:
+    requests: { cpu: 100m, memory: 128Mi }
+    limits:   { memory: 1Gi }
+  metricServer:
+    requests: { cpu: 100m, memory: 128Mi }
+    limits:   { memory: 1Gi }
+  webhooks:
+    requests: { cpu: 50m, memory: 64Mi }
+    limits:   { memory: 256Mi }
+
+podDisruptionBudget:
+  operator:
+    minAvailable: 1
+
+priorityClassName: system-cluster-critical
+
+prometheus:
+  operator:
+    enabled: true
+    serviceMonitor:
+      enabled: true
+  metricServer:
+    enabled: true
+    serviceMonitor:
+      enabled: true

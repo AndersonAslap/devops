@@ -1,0 +1,50 @@
+# MODELO DE PRODUÇÃO: combina piso por horário (cron) + escala por fila (rabbitmq),
+# com fallback, behavior e anotações de operação. Adapte nomes, limites e alvos.
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: worker-pedidos
+  namespace: loja
+  # Para pausar durante manutenção (congela em 3 réplicas) e depois retomar:
+  #   kubectl annotate scaledobject worker-pedidos -n loja autoscaling.keda.sh/paused-replicas="3"
+  #   kubectl annotate scaledobject worker-pedidos -n loja autoscaling.keda.sh/paused-replicas-
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: worker-pedidos
+  pollingInterval: 30
+  cooldownPeriod: 300
+  minReplicaCount: 2                      # SLA: nunca menos de 2 em produção
+  maxReplicaCount: 20                     # limitado pela capacidade do banco
+  fallback:
+    failureThreshold: 3
+    replicas: 6                           # se a fonte falhar, mantém capacidade segura
+  advanced:
+    restoreToOriginalReplicaCount: false
+    horizontalPodAutoscalerConfig:
+      behavior:
+        scaleUp:
+          stabilizationWindowSeconds: 0
+          policies:
+            - { type: Percent, value: 100, periodSeconds: 30 }
+        scaleDown:
+          stabilizationWindowSeconds: 600
+          policies:
+            - { type: Pods, value: 2, periodSeconds: 60 }
+  triggers:
+    - type: cron                          # piso de capacidade no horário comercial
+      metadata:
+        timezone: America/Sao_Paulo
+        start: "0 8 * * 1-5"
+        end: "0 19 * * 1-5"
+        desiredReplicas: "6"
+    - type: rabbitmq                      # picos acompanham a fila
+      metricType: AverageValue
+      metadata:
+        protocol: amqp
+        queueName: pedidos
+        mode: QueueLength
+        value: "20"
+      authenticationRef:
+        name: rabbitmq-auth

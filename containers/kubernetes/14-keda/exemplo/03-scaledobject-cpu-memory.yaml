@@ -1,0 +1,32 @@
+# Equivalente ao HPA nativo (CPU + memória). NÃO permite scale to zero (minReplicaCount >= 1).
+# Use este OU o 02 no mesmo Deployment: um workload só pode ter um ScaledObject.
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: demo-app-cpu
+  namespace: keda-demo
+spec:
+  scaleTargetRef:
+    name: demo-app
+  minReplicaCount: 2
+  maxReplicaCount: 8
+  advanced:
+    horizontalPodAutoscalerConfig:
+      behavior:
+        scaleUp:
+          stabilizationWindowSeconds: 0
+          policies:
+            - { type: Percent, value: 100, periodSeconds: 30 }
+        scaleDown:
+          stabilizationWindowSeconds: 300
+          policies:
+            - { type: Pods, value: 1, periodSeconds: 60 }
+  triggers:
+    - type: cpu
+      metricType: Utilization
+      metadata:
+        value: "70"             # % do request de CPU
+    - type: memory
+      metricType: AverageValue
+      metadata:
+        value: "100Mi"
