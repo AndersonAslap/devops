@@ -1,0 +1,101 @@
+# apiVersion: networking.k8s.io/v1
+# kind: Ingress
+# metadata:
+#   name: ingress-default
+# spec:
+#   ingressClassName: nginx
+#   rules:
+#     - http:
+#         paths:
+#           - path: /
+#             pathType: Prefix
+#             backend:
+#               service:
+#                 name: web-green-service
+#                 port:
+#                   number: 80
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ingress-default
+spec:
+  ingressClassName: nginx
+  defaultBackend:
+    service:
+      name: nginx
+      port:
+        number: 80
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ingress-path
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+spec:
+  ingressClassName: nginx
+  rules:
+    - http:
+        paths:
+          - path: /green
+            pathType: Prefix
+            backend:
+              service:
+                name: web-green-service
+                port:
+                  number: 80
+          - path: /blue
+            pathType: Prefix
+            backend:
+              service:
+                name: web-blue-service
+                port:
+                  number: 80
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ingress-domain
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: color.webapp.com.br
+      http:
+        paths:
+          - path: /green
+            pathType: Prefix
+            backend:
+              service:
+                name: web-green-service
+                port:
+                  number: 80
+          - path: /blue
+            pathType: Prefix
+            backend:
+              service:
+                name: web-blue-service
+                port:
+                  number: 80
+    - host: green.webapp.com.br
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: web-green-service
+                port:
+                  number: 80
+    - host: blue.webapp.com.br
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: web-blue-service
+                port:
+                  number: 80

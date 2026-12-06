@@ -1,0 +1,15 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  # Apenas 1 control-plane: em ambiente local (WSL com ~4,7 GiB de RAM) 3 control-planes
+  # (3 membros de etcd) esgotam memória/IO e fazem o "etcd-join" estourar o timeout.
+  # Detalhes em troubleshooting/01-erro-etcd-join-kind.md
+  - role: control-plane
+    extraPortMappings:
+      - containerPort: 30000
+        hostPort: 80
+        listenAddress: "0.0.0.0"
+        protocol: TCP
+  - role: worker
+  - role: worker
+  - role: worker
