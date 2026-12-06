@@ -1,24 +1,63 @@
-apiVersion: v1
-kind: Pod
+apiVersion: apps/v1
+kind: Deployment
 metadata:
-  name: web
-  labels:
-    app: web
+  name: simulador-do-caos
 spec:
-  containers:
-    - name: web
-      image: kubedevio/simulador-do-caos:v1
-      ports:
-        - containerPort: 3000
-  restartPolicy: Never
+  replicas: 1
+  selector:
+    matchLabels:
+      app: simulador-do-caos
+  template:
+    metadata:
+      labels:
+        app: simulador-do-caos
+    spec:
+      terminationGracePeriodSeconds: 30 # Tempo de espera para o container encerrar antes de ser forçado a terminar
+      containers:
+        - name: simulador-do-caos
+          image: kubedevio/simulador-do-caos:v1
+          ports:
+            - containerPort: 3000
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 3000
+              httpHeaders:
+                - name: Custom-Header
+                  value: Awesome
+            initialDelaySeconds: 3 # Número de segundos após o início do container para o liveness
+            periodSeconds: 10 # Intervalo de tempo entre as verificações
+            failureThreshold: 3 # Número de falhas pra considerar a aplicação não saudável
+            successThreshold: 1 # Número de sucessos para zerar o failureThreshold (No liveness é 1)
+            timeoutSeconds: 3 # Timeout da chamada
+          readinessProbe:
+            httpGet:
+              port: 3000
+              path: /ready
+              httpHeaders:
+                - name: Custom-Header
+                  value: Awesome
+            initialDelaySeconds: 3 # Número de segundos após o início do container para o readiness
+            periodSeconds: 4 # Intervalo de tempo entre as verificações
+            failureThreshold: 1 # Número de falhas pra considerar a aplicação não saudável
+            successThreshold: 2 # Número de sucessos para zerar o failureThreshold (No readiness é 2)
+            timeoutSeconds: 3 # Timeout da chamada
+          startupProbe:
+            httpGet:
+              port: 3000
+              path: /health
+            failureThreshold: 30 # Número de falhas pra considerar a aplicação não saudável
+            periodSeconds: 10 # Intervalo de tempo entre as verificações
+            successThreshold: 1 # Número de sucessos para zerar o failureThreshold (No startup é 1)
+            timeoutSeconds: 3 # Timeout da chamada
 ---
 apiVersion: v1
 kind: Service
 metadata:
-  name: web
+  name: simulador-do-caos
 spec:
   selector:
-    app: web
+    app: simulador-do-caos
   type: NodePort
   ports:
     - port: 80
