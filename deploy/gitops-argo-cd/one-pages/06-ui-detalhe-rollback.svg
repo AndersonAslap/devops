@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <rect width="1000" height="640" fill="#fff"/>
+  <text x="20" y="28" font-size="18" font-weight="bold" fill="#222">Tela 3: detalhe da application e HISTORY AND ROLLBACK</text>
+  <text x="20" y="48" font-size="12" fill="#777">Ilustração simplificada. Visualização em árvore depois de 3 réplicas e da troca de blue para green</text>
+
+  <!-- toolbar -->
+  <rect x="20" y="62" width="960" height="40" rx="6" fill="#eef2f5" stroke="#ccc"/>
+  <g font-size="11" font-weight="bold">
+    <rect x="32" y="70" width="90" height="24" rx="3" fill="#dfe6ea"/><text x="42" y="86" fill="#333">APP DETAILS</text>
+    <rect x="130" y="70" width="70" height="24" rx="3" fill="#dfe6ea"/><text x="142" y="86" fill="#333">APP DIFF</text>
+    <rect x="208" y="70" width="56" height="24" rx="3" fill="#00a2b3"/><text x="221" y="86" fill="#fff">SYNC</text>
+    <rect x="272" y="70" width="140" height="24" rx="3" fill="#ef7b4d"/><text x="282" y="86" fill="#fff">HISTORY AND ROLLBACK</text>
+    <rect x="420" y="70" width="70" height="24" rx="3" fill="#dfe6ea"/><text x="430" y="86" fill="#333">DELETE</text>
+    <rect x="498" y="70" width="74" height="24" rx="3" fill="#dfe6ea"/><text x="508" y="86" fill="#333">REFRESH</text>
+  </g>
+  <g font-size="10" fill="#555">
+    <text x="800" y="80">Visualização:</text>
+    <rect x="800" y="85" width="34" height="12" rx="2" fill="#00a2b3"/><text x="804" y="94" fill="#fff">árvore</text>
+    <rect x="838" y="85" width="30" height="12" rx="2" fill="#dfe6ea"/><text x="843" y="94">pods</text>
+    <rect x="872" y="85" width="34" height="12" rx="2" fill="#dfe6ea"/><text x="876" y="94">rede</text>
+    <rect x="910" y="85" width="40" height="12" rx="2" fill="#dfe6ea"/><text x="914" y="94">tabela</text>
+  </g>
+
+  <!-- status strip -->
+  <g font-size="12" fill="#333">
+    <text x="32" y="128" fill="#777">APP HEALTH</text><text x="32" y="146" fill="#18be94" font-weight="bold">♥ Healthy</text>
+    <text x="170" y="128" fill="#777">SYNC STATUS</text><text x="170" y="146" fill="#18be94" font-weight="bold">● Synced</text>
+    <text x="310" y="128" fill="#777">LAST SYNC</text><text x="310" y="146" fill="#18be94" font-weight="bold">✔ Sync OK</text>
+  </g>
+
+  <!-- árvore -->
+  <g font-size="11" fill="#333">
+    <rect x="30" y="200" width="120" height="44" rx="5" fill="#fff" stroke="#0d2c3b"/>
+    <text x="40" y="218" font-weight="bold">webcolor</text><text x="40" y="234" fill="#777">application</text>
+
+    <rect x="200" y="160" width="120" height="44" rx="5" fill="#fff" stroke="#18be94"/>
+    <text x="210" y="178" font-weight="bold">webcolor</text><text x="210" y="194" fill="#777">svc ♥</text>
+    <rect x="200" y="250" width="120" height="44" rx="5" fill="#fff" stroke="#18be94"/>
+    <text x="210" y="268" font-weight="bold">webcolor</text><text x="210" y="284" fill="#777">deploy ♥</text>
+
+    <rect x="370" y="140" width="120" height="36" rx="5" fill="#fff" stroke="#18be94"/>
+    <text x="380" y="162">endpoints</text>
+    <rect x="370" y="186" width="120" height="36" rx="5" fill="#fff" stroke="#18be94"/>
+    <text x="380" y="208">endpointslice</text>
+
+    <rect x="370" y="232" width="120" height="40" rx="5" fill="#fff" stroke="#bbb" stroke-dasharray="4 3"/>
+    <text x="380" y="250">rs (blue)</text><text x="380" y="264" fill="#999">0 pods, rev 1</text>
+    <rect x="370" y="284" width="120" height="40" rx="5" fill="#fff" stroke="#18be94"/>
+    <text x="380" y="302">rs (green)</text><text x="380" y="316" fill="#777">3 pods, rev 2</text>
+
+    <g>
+      <rect x="540" y="250" width="110" height="28" rx="5" fill="#fff" stroke="#18be94"/><text x="550" y="268">pod-xxxx1 ♥</text>
+      <rect x="540" y="286" width="110" height="28" rx="5" fill="#fff" stroke="#18be94"/><text x="550" y="304">pod-xxxx2 ♥</text>
+      <rect x="540" y="322" width="110" height="28" rx="5" fill="#fff" stroke="#18be94"/><text x="550" y="340">pod-xxxx3 ♥</text>
+    </g>
+  </g>
+  <g stroke="#999" stroke-width="1.2" fill="none">
+    <path d="M150 222 H175 V182 H200"/><path d="M175 222 V272 H200"/>
+    <path d="M320 182 H345 V158 H370"/><path d="M345 182 V204 H370"/>
+    <path d="M320 272 H345 V252 H370"/><path d="M345 272 V304 H370"/>
+    <path d="M490 304 H515 V264 H540"/><path d="M515 304 V300 H540"/><path d="M515 304 V336 H540"/>
+  </g>
+  <text x="540" y="370" font-size="11" fill="#555">Clique num pod: SUMMARY · EVENTS · LOGS</text>
+
+  <!-- painel history -->
+  <rect x="690" y="116" width="290" height="300" rx="6" fill="#fff" stroke="#ef7b4d" stroke-width="2"/>
+  <rect x="690" y="116" width="290" height="32" rx="6" fill="#fdebd0"/>
+  <text x="702" y="137" font-size="13" font-weight="bold" fill="#b9520f">History and Rollback</text>
+  <g font-size="11" fill="#333">
+    <rect x="702" y="160" width="266" height="70" rx="4" fill="#f4f6f8" stroke="#ccc"/>
+    <text x="712" y="178" font-weight="bold">Rev 3 · atual</text>
+    <text x="712" y="194">commit: "versão green"</text>
+    <text x="712" y="210" fill="#777">image: …:green</text>
+
+    <rect x="702" y="240" width="266" height="70" rx="4" fill="#f4f6f8" stroke="#ccc"/>
+    <text x="712" y="258" font-weight="bold">Rev 2</text>
+    <text x="712" y="274">commit: "réplicas = 3"</text>
+    <text x="712" y="290" fill="#777">image: …:blue</text>
+    <rect x="888" y="276" width="70" height="22" rx="3" fill="#ef7b4d"/><text x="896" y="291" fill="#fff" font-weight="bold">Rollback</text>
+
+    <rect x="702" y="320" width="266" height="70" rx="4" fill="#f4f6f8" stroke="#ccc"/>
+    <text x="712" y="338" font-weight="bold">Rev 1</text>
+    <text x="712" y="354">primeiro sync</text>
+    <text x="712" y="370" fill="#777">image: …:blue</text>
+  </g>
+
+  <!-- fluxo de mudança -->
+  <text x="30" y="440" font-size="14" font-weight="bold" fill="#222">O ciclo com sync manual</text>
+  <g font-size="12" text-anchor="middle" fill="#222" stroke="#444" stroke-width="1.3">
+    <rect x="30" y="456" width="150" height="56" rx="8" fill="#fdebd0"/>
+    <rect x="215" y="456" width="150" height="56" rx="8" fill="#eaf2f8"/>
+    <rect x="400" y="456" width="150" height="56" rx="8" fill="#fef9e7"/>
+    <rect x="585" y="456" width="150" height="56" rx="8" fill="#eaf2f8"/>
+    <rect x="770" y="456" width="200" height="56" rx="8" fill="#e9f7ef"/>
+  </g>
+  <g font-size="12" text-anchor="middle" fill="#222">
+    <text x="105" y="480">commit + push</text><text x="105" y="498" font-size="11" fill="#555">(muda o target state)</text>
+    <text x="290" y="480">REFRESH</text><text x="290" y="498" font-size="11" fill="#555">(compara Git x cluster)</text>
+    <text x="475" y="480">OutOfSync</text><text x="475" y="498" font-size="11" fill="#555">(nada é aplicado sozinho)</text>
+    <text x="660" y="480">SYNC</text><text x="660" y="498" font-size="11" fill="#555">→ SYNCHRONIZE</text>
+    <text x="870" y="480">Synced + Healthy</text><text x="870" y="498" font-size="11" fill="#555">(live state = target state)</text>
+  </g>
+  <g stroke="#444" stroke-width="1.5">
+    <line x1="180" y1="484" x2="211" y2="484"/><line x1="365" y1="484" x2="396" y2="484"/>
+    <line x1="550" y1="484" x2="581" y2="484"/><line x1="735" y1="484" x2="766" y2="484"/>
+  </g>
+  <g fill="#444">
+    <path d="M205 479 L213 484 L205 489z"/><path d="M390 479 L398 484 L390 489z"/>
+    <path d="M575 479 L583 484 L575 489z"/><path d="M760 479 L768 484 L760 489z"/>
+  </g>
+
+  <rect x="30" y="540" width="940" height="70" rx="6" fill="#fdecea" stroke="#e96d76"/>
+  <g font-size="12" fill="#333">
+    <text x="46" y="564" font-weight="bold" fill="#c0392b">Atenção ao rollback</text>
+    <text x="46" y="584">O rollback muda só o cluster (live state). O Git continua com a versão green, então a application fica OutOfSync.</text>
+    <text x="46" y="600">Corrija o problema no repositório e depois sincronize de novo.</text>
+  </g>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="822" viewBox="0 0 1296 822" role="img" aria-label="Microsserviços com NGINX como API Gateway">
+<defs>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1B2533" flood-opacity=".22"/></filter>
+<marker id="a3D4A5F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3D4A5F"/></marker><marker id="s3D4A5F" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#3D4A5F"/></marker>
+<marker id="aBFC6D1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#BFC6D1"/></marker><marker id="sBFC6D1" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#BFC6D1"/></marker>
+<marker id="aDD344C" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DD344C"/></marker><marker id="sDD344C" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DD344C"/></marker>
+<linearGradient id="hdr" x1="0" x2="1"><stop offset="0" stop-color="#232F3E"/><stop offset="1" stop-color="#3B4A63"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1296" height="822" rx="16" fill="#FBFCFE" stroke="#D5DBE5"/>
+<rect x="0" y="0" width="1296" height="78" rx="16" fill="url(#hdr)"/>
+<rect x="0" y="60" width="1296" height="18" fill="#3B4A63" opacity="0"/>
+<rect x="0" y="74" width="1296" height="4" fill="#FF9900"/>
+<text x="40" y="36" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">Microsserviços com NGINX como API Gateway</text>
+<text x="40" y="60" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D3E3">NGINX roteia por location para upstreams de cada serviço, valida auth com auth_request e aplica rate limit</text>
+<rect x="1001.9" y="22" width="253.60000000000002" height="30" rx="15" fill="#FF9900"/><text x="1128.7" y="42" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#1B2533">BACKEND · MICROSSERVIÇOS</text>
+<g class="group">
+<rect x="567.0" y="110.0" width="450.5" height="553.5" rx="10" fill="#F4F6FA" stroke="#5A6B86" stroke-width="1.6"/>
+<rect x="567.0" y="110.0" width="30" height="30" rx="8" fill="#5A6B86"/>
+<g transform="translate(568.0,111.0) scale(0.4375)"><rect x="14" y="14" width="36" height="10" rx="2" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="19" r="1.6" fill="#fff"/><rect x="14" y="27" width="36" height="10" rx="2" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="32" r="1.6" fill="#fff"/><rect x="14" y="40" width="36" height="10" rx="2" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="45" r="1.6" fill="#fff"/></g>
+<text x="607.0" y="130.0" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#3D4A5F">Hosts Docker / VMs</text>
+</g>
+<path d="M161.0 381.5 L250.5 381.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="205.75" cy="381.5" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="205.75" y="385.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">1</text>
+<path d="M322.5 381.5 L437.5 381.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M473.5 345.5 L473.5 253.8" fill="none" stroke="#DD344C" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#aDD344C)"/>
+<circle cx="473.49999999999994" cy="299.625" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="473.49999999999994" y="303.625" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">2</text>
+<path d="M509.5 381.5 L592.5 381.5 L592.5 185.8 L650.0 185.8" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<rect x="589.75" y="175.75" width="63" height="20" rx="10" fill="#fff" stroke="#3D4A5F" stroke-width="1"/>
+<text x="621.25" y="189.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#3D4A5F">/users/</text>
+<circle cx="577.75" cy="185.75" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="577.75" y="189.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">3</text>
+<path d="M509.5 381.5 L650.0 381.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<rect x="544.75" y="371.5" width="70" height="20" rx="10" fill="#fff" stroke="#3D4A5F" stroke-width="1"/>
+<text x="579.75" y="385.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#3D4A5F">/orders/</text>
+<path d="M509.5 381.5 L592.5 381.5 L592.5 563.8 L650.0 563.8" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<rect x="579.25" y="553.75" width="84" height="20" rx="10" fill="#fff" stroke="#3D4A5F" stroke-width="1"/>
+<text x="621.25" y="567.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#3D4A5F">/payments/</text>
+<path d="M722.0 185.8 L871.0 185.8" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M722.0 381.5 L871.0 381.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M722.0 563.8 L871.0 563.8" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M943.0 381.5 L1134.5 381.5" fill="none" stroke="#BFC6D1" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="1038.75" cy="381.5" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="1038.75" y="385.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">4</text>
+<g class="node">
+<rect x="97.0" y="353.5" width="56" height="56" rx="10" fill="#5A6B86" filter="url(#sh)"/>
+<g transform="translate(97.0,353.5) scale(0.875)"><circle cx="32" cy="23" r="8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 48c2-10 8-14 16-14s14 4 16 14" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="125.0" y="426.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Usuários</text>
+</g>
+<g class="node">
+<rect x="258.5" y="353.5" width="56" height="56" rx="10" fill="#5A6B86" filter="url(#sh)"/>
+<g transform="translate(258.5,353.5) scale(0.875)"><text x="32" y="39" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">53</text></g>
+<text x="286.5" y="426.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">DNS</text>
+</g>
+<g class="node">
+<rect x="445.49999999999994" y="353.5" width="56" height="56" rx="10" fill="#009639" filter="url(#sh)"/>
+<g transform="translate(445.49999999999994,353.5) scale(0.875)"><text x="32" y="43" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="900" fill="#fff">N</text></g>
+<text x="473.49999999999994" y="426.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">NGINX Gateway</text>
+<text x="473.49999999999994" y="441.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">TLS · limit_req · auth</text>
+</g>
+<g class="node">
+<rect x="445.49999999999994" y="157.75" width="56" height="56" rx="10" fill="#DD344C" filter="url(#sh)"/>
+<g transform="translate(445.49999999999994,157.75) scale(0.875)"><circle cx="23" cy="32" r="8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 32h20M44 32v7M50 32v5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="473.49999999999994" y="230.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">auth-svc</text>
+<text x="473.49999999999994" y="245.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">auth_request</text>
+</g>
+<g class="node">
+<rect x="663.0" y="152.75" width="56" height="56" rx="10" fill="#1D63ED" opacity="0.45"/>
+<rect x="658.0" y="157.75" width="56" height="56" rx="10" fill="#1D63ED" filter="url(#sh)"/>
+<g transform="translate(658.0,157.75) scale(0.875)"><rect x="12" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="20" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="20" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686.0" y="230.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">users ×2</text>
+<text x="686.0" y="245.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">upstream users</text>
+</g>
+<g class="node">
+<rect x="668.0" y="343.5" width="56" height="56" rx="10" fill="#1D63ED" opacity="0.42"/>
+<rect x="663.0" y="348.5" width="56" height="56" rx="10" fill="#1D63ED" opacity="0.48"/>
+<rect x="658.0" y="353.5" width="56" height="56" rx="10" fill="#1D63ED" filter="url(#sh)"/>
+<g transform="translate(658.0,353.5) scale(0.875)"><rect x="12" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="20" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="20" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686.0" y="426.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">orders ×3</text>
+<text x="686.0" y="441.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">upstream orders</text>
+</g>
+<g class="node">
+<rect x="663.0" y="530.75" width="56" height="56" rx="10" fill="#1D63ED" opacity="0.45"/>
+<rect x="658.0" y="535.75" width="56" height="56" rx="10" fill="#1D63ED" filter="url(#sh)"/>
+<g transform="translate(658.0,535.75) scale(0.875)"><rect x="12" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="20" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="20" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686.0" y="608.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">payments ×2</text>
+<text x="686.0" y="623.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">upstream payments</text>
+</g>
+<g class="node">
+<rect x="878.9999999999999" y="157.75" width="56" height="56" rx="10" fill="#336791" filter="url(#sh)"/>
+<g transform="translate(878.9999999999999,157.75) scale(0.875)"><ellipse cx="32" cy="18" rx="15" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18v28c0 7 30 7 30 0V18" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 27c0 7 30 7 30 0M17 36c0 7 30 7 30 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="906.9999999999999" y="230.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">DB users</text>
+</g>
+<g class="node">
+<rect x="878.9999999999999" y="353.5" width="56" height="56" rx="10" fill="#336791" filter="url(#sh)"/>
+<g transform="translate(878.9999999999999,353.5) scale(0.875)"><ellipse cx="32" cy="18" rx="15" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18v28c0 7 30 7 30 0V18" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 27c0 7 30 7 30 0M17 36c0 7 30 7 30 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="906.9999999999999" y="426.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">DB orders</text>
+</g>
+<g class="node">
+<rect x="878.9999999999999" y="535.75" width="56" height="56" rx="10" fill="#336791" filter="url(#sh)"/>
+<g transform="translate(878.9999999999999,535.75) scale(0.875)"><ellipse cx="32" cy="18" rx="15" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18v28c0 7 30 7 30 0V18" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 27c0 7 30 7 30 0M17 36c0 7 30 7 30 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="906.9999999999999" y="608.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">DB payments</text>
+</g>
+<g class="node">
+<rect x="1142.5" y="353.5" width="56" height="56" rx="10" fill="#FF6600" filter="url(#sh)"/>
+<g transform="translate(1142.5,353.5) scale(0.875)"><rect x="10" y="24" width="44" height="16" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 24v16M32 24v16M43 24v16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1170.5" y="426.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Broker de eventos</text>
+</g>
+<text x="40" y="697.5" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#1B2533">Fluxo</text>
+<circle cx="50.0" cy="719.5" r="10" fill="#FF9900"/><text x="50.0" y="723.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">1</text><text x="68.0" y="723.5" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Todo o tráfego externo entra por um único NGINX</text>
+<circle cx="50.0" cy="743.5" r="10" fill="#FF9900"/><text x="50.0" y="747.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">2</text><text x="68.0" y="747.5" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">auth_request valida o token antes de rotear</text>
+<circle cx="657.75" cy="719.5" r="10" fill="#FF9900"/><text x="657.75" y="723.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">3</text><text x="675.75" y="723.5" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">location /users/, /orders/, /payments/ → upstreams diferentes</text>
+<circle cx="657.75" cy="743.5" r="10" fill="#FF9900"/><text x="657.75" y="747.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">4</text><text x="675.75" y="747.5" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Serviços se comunicam por eventos, não pelo gateway</text>
+</svg>

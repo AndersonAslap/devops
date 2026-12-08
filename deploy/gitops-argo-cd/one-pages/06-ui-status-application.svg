@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <rect width="1000" height="560" fill="#fff"/>
+  <text x="20" y="28" font-size="18" font-weight="bold" fill="#222">Tela 2: o card da application, antes e depois do sync</text>
+  <text x="20" y="48" font-size="12" fill="#777">Ilustração simplificada. À esquerda, os filtros da lista de applications</text>
+
+  <!-- filtros -->
+  <rect x="20" y="66" width="190" height="470" rx="6" fill="#f4f6f8" stroke="#ccc"/>
+  <g font-size="12" fill="#333">
+    <text x="34" y="92" font-weight="bold">SYNC STATUS</text>
+    <rect x="34" y="104" width="11" height="11" fill="#fff" stroke="#888"/><text x="52" y="114">Unknown</text>
+    <rect x="34" y="124" width="11" height="11" fill="#fff" stroke="#888"/><text x="52" y="134">Synced</text>
+    <rect x="34" y="144" width="11" height="11" fill="#fff" stroke="#888"/><text x="52" y="154">OutOfSync</text>
+    <text x="34" y="190" font-weight="bold">HEALTH STATUS</text>
+    <rect x="34" y="202" width="11" height="11" fill="#fff" stroke="#888"/><text x="52" y="212">Healthy</text>
+    <rect x="34" y="222" width="11" height="11" fill="#fff" stroke="#888"/><text x="52" y="232">Progressing</text>
+    <rect x="34" y="242" width="11" height="11" fill="#fff" stroke="#888"/><text x="52" y="252">Degraded</text>
+    <rect x="34" y="262" width="11" height="11" fill="#fff" stroke="#888"/><text x="52" y="272">Missing</text>
+    <rect x="34" y="282" width="11" height="11" fill="#fff" stroke="#888"/><text x="52" y="292">Unknown</text>
+    <text x="34" y="328" font-weight="bold">LABELS</text>
+    <text x="34" y="364" font-weight="bold">PROJECTS</text>
+    <text x="34" y="400" font-weight="bold">CLUSTERS</text>
+    <text x="34" y="436" font-weight="bold">NAMESPACES</text>
+  </g>
+
+  <!-- card antes -->
+  <text x="240" y="84" font-size="14" font-weight="bold" fill="#b9520f">Logo após criar</text>
+  <rect x="240" y="96" width="340" height="230" rx="6" fill="#fff" stroke="#f4c030" stroke-width="2"/>
+  <rect x="240" y="96" width="6" height="230" fill="#f4c030"/>
+  <g font-size="12" fill="#333">
+    <text x="260" y="122" font-size="15" font-weight="bold">webcolor</text>
+    <text x="260" y="148" fill="#777">Project:</text><text x="350" y="148">default</text>
+    <text x="260" y="168" fill="#777">Labels:</text><text x="350" y="168">—</text>
+    <text x="260" y="188" fill="#777">Status:</text>
+    <circle cx="356" cy="184" r="6" fill="#f4c030"/><text x="368" y="188">Missing</text>
+    <circle cx="436" cy="184" r="6" fill="#f4c030"/><text x="448" y="188">OutOfSync</text>
+    <text x="260" y="208" fill="#777">Repository:</text><text x="350" y="208">github.com/…/&lt;repo&gt;</text>
+    <text x="260" y="228" fill="#777">Path:</text><text x="350" y="228">k8s</text>
+    <text x="260" y="248" fill="#777">Destination:</text><text x="350" y="248">in-cluster / webcolor</text>
+  </g>
+  <g font-size="11" font-weight="bold">
+    <rect x="260" y="272" width="60" height="24" rx="3" fill="#00a2b3"/><text x="275" y="288" fill="#fff">SYNC</text>
+    <rect x="328" y="272" width="80" height="24" rx="3" fill="#dfe6ea"/><text x="340" y="288" fill="#333">REFRESH</text>
+    <rect x="416" y="272" width="70" height="24" rx="3" fill="#dfe6ea"/><text x="428" y="288" fill="#333">DELETE</text>
+  </g>
+
+  <!-- card depois -->
+  <text x="620" y="84" font-size="14" font-weight="bold" fill="#1e8449">Depois do sync com sucesso</text>
+  <rect x="620" y="96" width="340" height="230" rx="6" fill="#fff" stroke="#18be94" stroke-width="2"/>
+  <rect x="620" y="96" width="6" height="230" fill="#18be94"/>
+  <g font-size="12" fill="#333">
+    <text x="640" y="122" font-size="15" font-weight="bold">webcolor</text>
+    <text x="640" y="148" fill="#777">Project:</text><text x="730" y="148">default</text>
+    <text x="640" y="168" fill="#777">Labels:</text><text x="730" y="168">—</text>
+    <text x="640" y="188" fill="#777">Status:</text>
+    <text x="728" y="189" fill="#18be94" font-size="14">♥</text><text x="744" y="188">Healthy</text>
+    <circle cx="816" cy="184" r="6" fill="#18be94"/><text x="828" y="188">Synced</text>
+    <text x="640" y="208" fill="#777">Repository:</text><text x="730" y="208">github.com/…/&lt;repo&gt;</text>
+    <text x="640" y="228" fill="#777">Path:</text><text x="730" y="228">k8s</text>
+    <text x="640" y="248" fill="#777">Destination:</text><text x="730" y="248">in-cluster / webcolor</text>
+  </g>
+  <g font-size="11" font-weight="bold">
+    <rect x="640" y="272" width="60" height="24" rx="3" fill="#00a2b3"/><text x="655" y="288" fill="#fff">SYNC</text>
+    <rect x="708" y="272" width="80" height="24" rx="3" fill="#dfe6ea"/><text x="720" y="288" fill="#333">REFRESH</text>
+    <rect x="796" y="272" width="70" height="24" rx="3" fill="#dfe6ea"/><text x="808" y="288" fill="#333">DELETE</text>
+  </g>
+
+  <!-- erro do primeiro sync -->
+  <text x="240" y="370" font-size="14" font-weight="bold" fill="#c0392b">No meio do caminho: o primeiro sync falhou</text>
+  <rect x="240" y="382" width="720" height="110" rx="6" fill="#fdecea" stroke="#e96d76"/>
+  <g font-size="12" fill="#333">
+    <text x="258" y="408" font-weight="bold" fill="#c0392b">✖ Sync failed</text>
+    <text x="258" y="430">one or more objects failed to apply, reason: namespaces "webcolor" not found</text>
+    <text x="258" y="460" fill="#555">Correção: criar o namespace e sincronizar de novo</text>
+    <rect x="258" y="468" width="300" height="20" rx="3" fill="#0d2c3b"/>
+    <text x="266" y="482" font-family="Consolas, monospace" fill="#e8f1f5">kubectl create namespace webcolor</text>
+  </g>
+  <line x1="410" y1="326" x2="410" y2="380" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="580" y1="210" x2="616" y2="210" stroke="#444" stroke-width="2"/>
+  <path d="M610 204 L618 210 L610 216z" fill="#444"/>
+</svg>

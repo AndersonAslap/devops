@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1338" height="893" viewBox="0 0 1338 893" role="img" aria-label="Microsserviços em ECS Fargate">
+<defs>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1B2533" flood-opacity=".22"/></filter>
+<marker id="a3D4A5F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3D4A5F"/></marker><marker id="s3D4A5F" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#3D4A5F"/></marker>
+<marker id="a8C4FFF" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8C4FFF"/></marker><marker id="s8C4FFF" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#8C4FFF"/></marker>
+<marker id="aBFC6D1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#BFC6D1"/></marker><marker id="sBFC6D1" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#BFC6D1"/></marker>
+<linearGradient id="hdr" x1="0" x2="1"><stop offset="0" stop-color="#232F3E"/><stop offset="1" stop-color="#3B4A63"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1338" height="893" rx="16" fill="#FBFCFE" stroke="#D5DBE5"/>
+<rect x="0" y="0" width="1338" height="78" rx="16" fill="url(#hdr)"/>
+<rect x="0" y="60" width="1338" height="18" fill="#3B4A63" opacity="0"/>
+<rect x="0" y="74" width="1338" height="4" fill="#FF9900"/>
+<text x="40" y="36" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">Microsserviços em ECS Fargate</text>
+<text x="40" y="60" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D3E3">Um ECS Service por microsserviço, ECS Service Connect para chamadas internas e EventBridge para eventos</text>
+<rect x="1044.4" y="22" width="253.60000000000002" height="30" rx="15" fill="#FF9900"/><text x="1171.2" y="42" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#1B2533">BACKEND · MICROSSERVIÇOS</text>
+<g class="group">
+<rect x="363.0" y="110" width="935.0" height="600.75" rx="10" fill="#FFFFFF" stroke="#232F3E" stroke-width="1.6"/>
+<rect x="363.0" y="110" width="30" height="30" rx="8" fill="#232F3E"/>
+<g transform="translate(364.0,111) scale(0.4375)"><path d="M20 44a10 10 0 0 1 0-20 13 13 0 0 1 25 2 9 9 0 0 1-1 18z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="32" width="10" height="8" fill="#fff"/></g>
+<text x="403.0" y="130" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#232F3E">AWS Cloud</text>
+</g>
+<g class="group">
+<rect x="558.5" y="143.75" width="501.5" height="553.5" rx="10" fill="#FFF6EE" stroke="#ED7100" stroke-width="1.6"/>
+<rect x="558.5" y="143.75" width="30" height="30" rx="8" fill="#ED7100"/>
+<g transform="translate(559.5,144.75) scale(0.4375)"><rect x="12" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="34" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="20" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="20" width="12" height="12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="598.5" y="163.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#C25E00">Cluster ECS · namespace Service Connect</text>
+</g>
+<g class="group">
+<rect x="575.5" y="177.5" width="212.5000000000001" height="141.75" rx="10" fill="none" stroke="#ED7100" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="587.5" y="197.5" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#C25E00">svc users</text>
+</g>
+<g class="group">
+<rect x="575.5" y="346.25" width="212.5000000000001" height="141.75" rx="10" fill="none" stroke="#ED7100" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="587.5" y="366.25" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#C25E00">svc orders</text>
+</g>
+<g class="group">
+<rect x="575.5" y="515.0" width="212.5000000000001" height="141.75" rx="10" fill="none" stroke="#ED7100" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="587.5" y="535.0" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#C25E00">svc payments</text>
+</g>
+<path d="M161.0 408.5 L250.5 408.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="205.75" cy="408.5" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="205.75" y="412.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">1</text>
+<path d="M322.5 408.5 L437.5 408.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="380.0" cy="408.5" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="380.0" y="412.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">2</text>
+<path d="M509.5 408.5 L541.5 408.5 L541.5 239.8 L650.0 239.8" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M509.5 408.5 L650.0 408.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M509.5 408.5 L541.5 408.5 L541.5 577.2 L650.0 577.2" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M722.0 408.5 L888.0 408.5" fill="none" stroke="#8C4FFF" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a8C4FFF)" marker-start="url(#s8C4FFF)"/>
+<circle cx="805.0" cy="408.5" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="805.0" y="412.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">3</text>
+<path d="M722.0 239.8 L1160.0 239.8" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="941.0" cy="239.75" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="941.0" y="243.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">4</text>
+<path d="M960.0 408.5 L1160.0 408.5" fill="none" stroke="#BFC6D1" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M722.0 577.2 L1160.0 577.2" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="941.0" cy="577.25" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="941.0" y="581.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">5</text>
+<path d="M161.0 624.5 L437.5 624.5" fill="none" stroke="#3D4A5F" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a3D4A5F)"/>
+<circle cx="299.25" cy="624.5" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="299.25" y="628.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">6</text>
+<g class="node">
+<rect x="97.0" y="380.5" width="56" height="56" rx="10" fill="#5A6B86" filter="url(#sh)"/>
+<g transform="translate(97.0,380.5) scale(0.875)"><circle cx="32" cy="23" r="8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 48c2-10 8-14 16-14s14 4 16 14" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="125.0" y="453.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Usuários</text>
+</g>
+<g class="node">
+<rect x="258.5" y="380.5" width="56" height="56" rx="10" fill="#E7157B" filter="url(#sh)"/>
+<g transform="translate(258.5,380.5) scale(0.875)"><text x="32" y="39" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#fff">&lt;/&gt;</text></g>
+<text x="286.5" y="453.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">API Gateway</text>
+<text x="286.5" y="468.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">auth JWT</text>
+</g>
+<g class="node">
+<rect x="445.49999999999994" y="380.5" width="56" height="56" rx="10" fill="#8C4FFF" filter="url(#sh)"/>
+<g transform="translate(445.49999999999994,380.5) scale(0.875)"><circle cx="20" cy="32" r="6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 32h22M26 29l20-12M26 35l20 12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 14l3 3-3 3M45 29l3 3-3 3M44 44l3 3-3 3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="473.49999999999994" y="453.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">ALB interno</text>
+<text x="473.49999999999994" y="468.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">VPC Link</text>
+</g>
+<g class="node">
+<rect x="663.0" y="206.75" width="56" height="56" rx="10" fill="#ED7100" opacity="0.45"/>
+<rect x="658.0" y="211.75" width="56" height="56" rx="10" fill="#ED7100" filter="url(#sh)"/>
+<g transform="translate(658.0,211.75) scale(0.875)"><path d="M32 12l18 10v20L32 52 14 42V22z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 26h16M24 32h12M24 38h8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686.0" y="284.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">users</text>
+</g>
+<g class="node">
+<rect x="663.0" y="375.5" width="56" height="56" rx="10" fill="#ED7100" opacity="0.45"/>
+<rect x="658.0" y="380.5" width="56" height="56" rx="10" fill="#ED7100" filter="url(#sh)"/>
+<g transform="translate(658.0,380.5) scale(0.875)"><path d="M32 12l18 10v20L32 52 14 42V22z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 26h16M24 32h12M24 38h8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686.0" y="453.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">orders</text>
+</g>
+<g class="node">
+<rect x="663.0" y="544.25" width="56" height="56" rx="10" fill="#ED7100" opacity="0.45"/>
+<rect x="658.0" y="549.25" width="56" height="56" rx="10" fill="#ED7100" filter="url(#sh)"/>
+<g transform="translate(658.0,549.25) scale(0.875)"><path d="M32 12l18 10v20L32 52 14 42V22z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 26h16M24 32h12M24 38h8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686.0" y="622.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">payments</text>
+</g>
+<g class="node">
+<rect x="896.0" y="380.5" width="56" height="56" rx="10" fill="#8C4FFF" filter="url(#sh)"/>
+<g transform="translate(896.0,380.5) scale(0.875)"><path d="M14 18l12-4 12 4 12-4v32l-12 4-12-4-12 4z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 14v32M38 18v32" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="924.0" y="453.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Service Connect</text>
+<text x="924.0" y="468.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">proxy Envoy gerenciado</text>
+</g>
+<g class="node">
+<rect x="1168.0" y="211.75" width="56" height="56" rx="10" fill="#C925D1" filter="url(#sh)"/>
+<g transform="translate(1168.0,211.75) scale(0.875)"><ellipse cx="32" cy="18" rx="15" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18v28c0 7 30 7 30 0V18" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 27c0 7 30 7 30 0M17 36c0 7 30 7 30 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1196.0" y="284.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">RDS users</text>
+</g>
+<g class="node">
+<rect x="1168.0" y="380.5" width="56" height="56" rx="10" fill="#C925D1" filter="url(#sh)"/>
+<g transform="translate(1168.0,380.5) scale(0.875)"><ellipse cx="32" cy="18" rx="15" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18v28c0 7 30 7 30 0V18" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 26l-6 10h8l-6 10" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1196.0" y="453.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">DynamoDB orders</text>
+</g>
+<g class="node">
+<rect x="1168.0" y="549.25" width="56" height="56" rx="10" fill="#E7157B" filter="url(#sh)"/>
+<g transform="translate(1168.0,549.25) scale(0.875)"><path d="M36 12L20 36h12l-4 16 16-24H32z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1196.0" y="622.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">EventBridge</text>
+<text x="1196.0" y="637.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">barramento de eventos</text>
+</g>
+<g class="node">
+<rect x="445.49999999999994" y="596.5" width="56" height="56" rx="10" fill="#ED7100" filter="url(#sh)"/>
+<g transform="translate(445.49999999999994,596.5) scale(0.875)"><rect x="14" y="14" width="36" height="36" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 26h36M14 38h36M26 14v36" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="473.49999999999994" y="669.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Amazon ECR</text>
+<text x="473.49999999999994" y="684.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">1 repo por serviço</text>
+</g>
+<g class="node">
+<rect x="97.0" y="596.5" width="56" height="56" rx="10" fill="#24292F" filter="url(#sh)"/>
+<g transform="translate(97.0,596.5) scale(0.875)"><circle cx="22" cy="18" r="4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="46" r="4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="42" cy="26" r="4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 22v20M42 30c0 8-20 6-20 12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="125.0" y="669.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">GitHub Actions</text>
+<text x="125.0" y="684.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">1 pipeline por serviço</text>
+</g>
+<text x="40" y="744.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#1B2533">Fluxo</text>
+<circle cx="50.0" cy="766.75" r="10" fill="#FF9900"/><text x="50.0" y="770.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">1</text><text x="68.0" y="770.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">API Gateway valida JWT e aplica throttling</text>
+<circle cx="50.0" cy="790.75" r="10" fill="#FF9900"/><text x="50.0" y="794.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">2</text><text x="68.0" y="794.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">VPC Link leva ao ALB interno (regras por path)</text>
+<circle cx="50.0" cy="814.75" r="10" fill="#FF9900"/><text x="50.0" y="818.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">3</text><text x="68.0" y="818.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">orders chama payments via http://payments:8080 (Service Connect)</text>
+<circle cx="679.0" cy="766.75" r="10" fill="#FF9900"/><text x="679.0" y="770.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">4</text><text x="697.0" y="770.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Cada serviço com seu banco</text>
+<circle cx="679.0" cy="790.75" r="10" fill="#FF9900"/><text x="679.0" y="794.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">5</text><text x="697.0" y="794.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Eventos de domínio publicados no EventBridge</text>
+<circle cx="679.0" cy="814.75" r="10" fill="#FF9900"/><text x="679.0" y="818.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">6</text><text x="697.0" y="818.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Cada serviço tem pipeline e imagem próprios (deploy independente)</text>
+</svg>

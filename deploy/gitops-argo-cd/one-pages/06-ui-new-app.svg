@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <rect width="1000" height="720" fill="#fff"/>
+  <text x="20" y="28" font-size="18" font-weight="bold" fill="#222">Tela 1: + NEW APP (formulário de criação)</text>
+  <text x="20" y="48" font-size="12" fill="#777">Ilustração simplificada da interface do Argo CD, com os valores usados na aula</text>
+
+  <!-- janela -->
+  <rect x="20" y="62" width="960" height="640" rx="8" fill="#f4f6f8" stroke="#bbb"/>
+  <!-- sidebar -->
+  <rect x="20" y="62" width="70" height="640" rx="8" fill="#0d2c3b"/>
+  <circle cx="55" cy="95" r="16" fill="#ef7b4d"/>
+  <g fill="#9fb7c3" font-size="10" text-anchor="middle">
+    <rect x="35" y="130" width="40" height="34" rx="4" fill="#1f4a5e"/>
+    <text x="55" y="151" fill="#fff">Apps</text>
+    <text x="55" y="195">Settings</text>
+    <text x="55" y="235">User</text>
+    <text x="55" y="275">Docs</text>
+  </g>
+
+  <!-- fundo: barra applications -->
+  <text x="110" y="92" font-size="15" fill="#555">Applications</text>
+  <g font-size="11" font-weight="bold">
+    <rect x="110" y="104" width="90" height="26" rx="3" fill="#00a2b3"/><text x="124" y="121" fill="#fff">+ NEW APP</text>
+    <rect x="208" y="104" width="90" height="26" rx="3" fill="#dfe6ea"/><text x="220" y="121" fill="#333">SYNC APPS</text>
+    <rect x="306" y="104" width="110" height="26" rx="3" fill="#dfe6ea"/><text x="318" y="121" fill="#333">REFRESH APPS</text>
+  </g>
+
+  <!-- painel lateral do formulário -->
+  <rect x="440" y="62" width="540" height="640" fill="#fff" stroke="#ccc"/>
+  <rect x="440" y="62" width="540" height="44" fill="#eef2f5"/>
+  <g font-size="11" font-weight="bold">
+    <rect x="456" y="72" width="70" height="24" rx="3" fill="#00a2b3"/><text x="471" y="88" fill="#fff">CREATE</text>
+    <rect x="534" y="72" width="70" height="24" rx="3" fill="#dfe6ea"/><text x="548" y="88" fill="#333">CANCEL</text>
+  </g>
+  <text x="900" y="89" font-size="11" fill="#00a2b3">EDIT AS YAML</text>
+
+  <!-- seções -->
+  <g font-size="12" fill="#333">
+    <!-- GENERAL -->
+    <text x="460" y="134" font-weight="bold" font-size="13" fill="#0d2c3b">GENERAL</text>
+    <text x="460" y="158">Application Name</text>
+    <rect x="640" y="144" width="320" height="22" rx="3" fill="#fff" stroke="#aaa"/><text x="648" y="160">webcolor</text>
+    <text x="460" y="188">Project Name</text>
+    <rect x="640" y="174" width="320" height="22" rx="3" fill="#fff" stroke="#aaa"/><text x="648" y="190">default</text>
+    <text x="460" y="218">Sync Policy</text>
+    <rect x="640" y="204" width="320" height="22" rx="3" fill="#fff" stroke="#aaa"/><text x="648" y="220">Manual</text>
+    <text x="460" y="246" fill="#999">Sync Options (não usado agora)</text>
+
+    <!-- SOURCE -->
+    <line x1="460" y1="262" x2="960" y2="262" stroke="#e1e5e8"/>
+    <text x="460" y="286" font-weight="bold" font-size="13" fill="#0d2c3b">SOURCE</text>
+    <text x="460" y="310">Tipo</text>
+    <rect x="640" y="296" width="80" height="22" rx="3" fill="#00a2b3"/><text x="668" y="312" fill="#fff">GIT</text>
+    <rect x="726" y="296" width="80" height="22" rx="3" fill="#dfe6ea"/><text x="751" y="312">HELM</text>
+    <text x="460" y="340">Repository URL</text>
+    <rect x="640" y="326" width="320" height="22" rx="3" fill="#fff" stroke="#aaa"/><text x="648" y="342" font-size="11">https://github.com/&lt;seu-usuario&gt;/&lt;repo&gt;.git</text>
+    <text x="460" y="370">Revision</text>
+    <rect x="640" y="356" width="320" height="22" rx="3" fill="#fff" stroke="#aaa"/><text x="648" y="372">HEAD</text>
+    <text x="460" y="400">Path</text>
+    <rect x="640" y="386" width="320" height="22" rx="3" fill="#fff" stroke="#aaa"/><text x="648" y="402">k8s</text>
+
+    <!-- DESTINATION -->
+    <line x1="460" y1="422" x2="960" y2="422" stroke="#e1e5e8"/>
+    <text x="460" y="446" font-weight="bold" font-size="13" fill="#0d2c3b">DESTINATION</text>
+    <text x="460" y="470">Cluster URL</text>
+    <rect x="640" y="456" width="320" height="22" rx="3" fill="#fff" stroke="#aaa"/><text x="648" y="472" font-size="11">https://kubernetes.default.svc</text>
+    <text x="460" y="500">Namespace</text>
+    <rect x="640" y="486" width="320" height="22" rx="3" fill="#fff" stroke="#aaa"/><text x="648" y="502">webcolor</text>
+
+    <!-- DIRECTORY -->
+    <line x1="460" y1="522" x2="960" y2="522" stroke="#e1e5e8"/>
+    <text x="460" y="546" font-weight="bold" font-size="13" fill="#0d2c3b">DIRECTORY</text>
+    <rect x="460" y="558" width="12" height="12" fill="#fff" stroke="#888"/><text x="480" y="569">Directory Recurse</text>
+    <text x="460" y="594" fill="#999">Include / Exclude (não usado agora)</text>
+  </g>
+
+  <!-- anotações -->
+  <g font-size="11" fill="#b9520f">
+    <text x="110" y="200">① Nome e projeto: toda application</text>
+    <text x="110" y="215">    pertence a um projeto (aqui, default).</text>
+    <text x="110" y="240">② Sync manual: nada acontece até</text>
+    <text x="110" y="255">    eu clicar em SYNC.</text>
+    <text x="110" y="320">③ Source: o repositório Git (fonte</text>
+    <text x="110" y="335">    da verdade) e a pasta com os</text>
+    <text x="110" y="350">    manifestos (path).</text>
+    <text x="110" y="460">④ Destination: kubernetes.default.svc</text>
+    <text x="110" y="475">    é o próprio cluster onde o Argo CD</text>
+    <text x="110" y="490">    roda.</text>
+    <text x="110" y="515">⑤ Namespace: o Argo CD NÃO cria</text>
+    <text x="110" y="530">    por padrão. Crie antes!</text>
+  </g>
+  <g stroke="#ef7b4d" stroke-width="1.2" stroke-dasharray="4 3" fill="none">
+    <line x1="330" y1="205" x2="636" y2="182"/>
+    <line x1="300" y1="245" x2="636" y2="215"/>
+    <line x1="300" y1="335" x2="636" y2="350"/>
+    <line x1="330" y1="470" x2="636" y2="467"/>
+    <line x1="300" y1="520" x2="636" y2="497"/>
+  </g>
+</svg>

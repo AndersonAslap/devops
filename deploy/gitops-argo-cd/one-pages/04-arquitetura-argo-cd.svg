@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e8449"/></marker>
+  </defs>
+  <rect width="1000" height="540" fill="#fff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold" fill="#222">Arquitetura do Argo CD: quem faz o quê</text>
+
+  <!-- Cluster -->
+  <rect x="190" y="55" width="665" height="470" rx="14" fill="#f8f9fa" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="205" y="80" font-size="13" fill="#555">Cluster Kubernetes (componentes do Argo CD)</text>
+
+  <!-- Externos -->
+  <g stroke="#444" stroke-width="1.5">
+    <rect x="20" y="130" width="140" height="64" rx="8" fill="#fdebd0"/>
+    <rect x="20" y="320" width="140" height="64" rx="8" fill="#fdebd0"/>
+    <rect x="870" y="130" width="120" height="64" rx="8" fill="#fdebd0"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="90" y="157">Você</text>
+    <text x="90" y="177" font-size="12">CLI ou interface web</text>
+    <text x="90" y="347">Repositório Git</text>
+    <text x="90" y="367" font-size="12">(fonte da verdade)</text>
+    <text x="930" y="157">Login externo</text>
+    <text x="930" y="177" font-size="12">OIDC, LDAP...</text>
+  </g>
+
+  <!-- Componentes -->
+  <g stroke-width="2">
+    <rect x="225" y="130" width="180" height="74" rx="10" fill="#d6eaf8" stroke="#2874a6"/>
+    <rect x="560" y="130" width="160" height="74" rx="10" fill="#fcf3cf" stroke="#b7950b"/>
+    <rect x="225" y="320" width="180" height="74" rx="10" fill="#e8daef" stroke="#7d3c98"/>
+    <rect x="465" y="320" width="130" height="74" rx="10" fill="#fadbd8" stroke="#c0392b"/>
+    <rect x="650" y="320" width="180" height="74" rx="10" fill="#d5f5e3" stroke="#1e8449"/>
+    <rect x="650" y="450" width="180" height="56" rx="10" fill="#fff" stroke="#1e8449"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="315" y="162" font-weight="bold">API Server</text>
+    <text x="315" y="182" font-size="12">porta de entrada do Argo CD</text>
+    <text x="640" y="162" font-weight="bold">Dex</text>
+    <text x="640" y="182" font-size="12">autenticação</text>
+    <text x="315" y="352" font-weight="bold">Repository Server</text>
+    <text x="315" y="372" font-size="12">lê o Git e gera o manifesto</text>
+    <text x="530" y="352" font-weight="bold">Redis</text>
+    <text x="530" y="372" font-size="12">cache dos manifestos</text>
+    <text x="740" y="352" font-weight="bold">Application Controller</text>
+    <text x="740" y="372" font-size="12">aplica no cluster</text>
+    <text x="740" y="474" font-weight="bold">Recursos do cluster</text>
+    <text x="740" y="493" font-size="12">Deployments, Services...</text>
+  </g>
+
+  <!-- Setas -->
+  <g stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="160" y1="162" x2="223" y2="162"/>
+    <line x1="405" y1="167" x2="558" y2="167"/>
+    <line x1="720" y1="162" x2="868" y2="162"/>
+    <line x1="160" y1="352" x2="223" y2="352"/>
+    <line x1="405" y1="357" x2="463" y2="357"/>
+  </g>
+  <g stroke="#1e8449" stroke-width="2.5" fill="none" marker-end="url(#g)">
+    <line x1="595" y1="357" x2="648" y2="357"/>
+    <line x1="740" y1="394" x2="740" y2="448"/>
+  </g>
+  <text x="490" y="152" text-anchor="middle" font-size="11" fill="#555">login</text>
+  <text x="194" y="145" font-size="11" fill="#555">comandos</text>
+  <text x="434" y="410" text-anchor="middle" font-size="11" fill="#555">guarda</text>
+  <text x="621" y="410" text-anchor="middle" font-size="11" fill="#1e8449">usa</text>
+  <text x="752" y="430" font-size="12" fill="#1e8449">aplica (apply)</text>
+
+  <!-- Legenda -->
+  <text x="225" y="450" font-size="13" fill="#555">Fluxo do deploy:</text>
+  <text x="225" y="472" font-size="13" fill="#555">Git &#8594; Repository Server &#8594; Redis &#8594; Application Controller &#8594; cluster</text>
+</svg>

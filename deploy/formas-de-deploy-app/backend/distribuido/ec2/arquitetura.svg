@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1457" height="893" viewBox="0 0 1457 893" role="img" aria-label="Sistema Distribuído em Amazon EC2">
+<defs>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1B2533" flood-opacity=".22"/></filter>
+<marker id="a3D4A5F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3D4A5F"/></marker><marker id="s3D4A5F" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#3D4A5F"/></marker>
+<marker id="a7AA116" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7AA116"/></marker><marker id="s7AA116" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#7AA116"/></marker>
+<marker id="aC925D1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C925D1"/></marker><marker id="sC925D1" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#C925D1"/></marker>
+<marker id="aE7157B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#E7157B"/></marker><marker id="sE7157B" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#E7157B"/></marker>
+<linearGradient id="hdr" x1="0" x2="1"><stop offset="0" stop-color="#232F3E"/><stop offset="1" stop-color="#3B4A63"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1457" height="893" rx="16" fill="#FBFCFE" stroke="#D5DBE5"/>
+<rect x="0" y="0" width="1457" height="78" rx="16" fill="url(#hdr)"/>
+<rect x="0" y="60" width="1457" height="18" fill="#3B4A63" opacity="0"/>
+<rect x="0" y="74" width="1457" height="4" fill="#FF9900"/>
+<text x="40" y="36" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">Sistema Distribuído em Amazon EC2</text>
+<text x="40" y="60" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D3E3">API stateless + fila + workers assíncronos, cada camada com seu Auto Scaling Group</text>
+<rect x="1191.6" y="22" width="225.4" height="30" rx="15" fill="#FF9900"/><text x="1304.3" y="42" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#1B2533">BACKEND · DISTRIBUÍDO</text>
+<g class="group">
+<rect x="363.0" y="110" width="1054.0" height="600.75" rx="10" fill="#FFFFFF" stroke="#232F3E" stroke-width="1.6"/>
+<rect x="363.0" y="110" width="30" height="30" rx="8" fill="#232F3E"/>
+<g transform="translate(364.0,111) scale(0.4375)"><path d="M20 44a10 10 0 0 1 0-20 13 13 0 0 1 25 2 9 9 0 0 1-1 18z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="32" width="10" height="8" fill="#fff"/></g>
+<text x="403.0" y="130" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#232F3E">AWS Cloud</text>
+</g>
+<g class="group">
+<rect x="380.0" y="143.75" width="1020.0" height="553.5" rx="10" fill="none" stroke="#00A4A6" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="380.0" y="143.75" width="30" height="30" rx="8" fill="#00A4A6"/>
+<g transform="translate(381.0,144.75) scale(0.4375)"><circle cx="32" cy="32" r="16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="32" cy="32" rx="7" ry="16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 32h32M18 24h28M18 40h28" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="420.0" y="163.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#00A4A6">Região</text>
+</g>
+<g class="group">
+<rect x="567.0" y="265.25" width="212.4999999999999" height="168.75" rx="10" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6"/>
+<rect x="567.0" y="265.25" width="30" height="30" rx="8" fill="#00A4A6"/>
+<g transform="translate(568.0,266.25) scale(0.4375)"><rect x="18" y="28" width="28" height="22" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 28v-6a8 8 0 0 1 16 0v6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="39" r="2.5" fill="#fff"/></g>
+<text x="607.0" y="285.25" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#147EBA">ASG · API</text>
+</g>
+<g class="group">
+<rect x="991.9999999999999" y="272.0" width="212.5000000000001" height="162.0" rx="10" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6"/>
+<rect x="991.9999999999999" y="272.0" width="30" height="30" rx="8" fill="#00A4A6"/>
+<g transform="translate(992.9999999999999,273.0) scale(0.4375)"><rect x="18" y="28" width="28" height="22" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 28v-6a8 8 0 0 1 16 0v6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="39" r="2.5" fill="#fff"/></g>
+<text x="1032.0" y="292.0" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#147EBA">ASG · Workers</text>
+</g>
+<g class="group">
+<rect x="991.9999999999999" y="474.5" width="212.5000000000001" height="155.25" rx="10" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6"/>
+<rect x="991.9999999999999" y="474.5" width="30" height="30" rx="8" fill="#00A4A6"/>
+<g transform="translate(992.9999999999999,475.5) scale(0.4375)"><rect x="18" y="28" width="28" height="22" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 28v-6a8 8 0 0 1 16 0v6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="39" r="2.5" fill="#fff"/></g>
+<text x="1032.0" y="494.5" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#147EBA">Dados</text>
+</g>
+<path d="M161.0 341.0 L250.5 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="205.75" cy="341.0" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="205.75" y="345.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">1</text>
+<path d="M322.5 341.0 L437.5 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="380.0" cy="341.0" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="380.0" y="345.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">2</text>
+<path d="M509.5 341.0 L641.5 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M677.5 305.0 L677.5 249.7" fill="none" stroke="#C925D1" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#aC925D1)"/>
+<path d="M713.5 341.0 L845.5 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="779.5" cy="341.0" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="779.5" y="345.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">3</text>
+<path d="M917.5 341.0 L1066.5 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="992.0" cy="341.0" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="992.0" y="345.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">4</text>
+<path d="M1138.5 341.0 L1279.0 341.0" fill="none" stroke="#7AA116" stroke-width="2" marker-end="url(#a7AA116)"/>
+<path d="M677.5 407.0 L677.5 658.2 L1102.5 658.2 L1102.5 611.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="890.0" cy="658.25" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="890.0" y="662.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">5</text>
+<path d="M1102.5 407.0 L1102.5 505.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M881.5 407.0 L881.5 505.5" fill="none" stroke="#E7157B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#aE7157B)"/>
+<circle cx="881.5" cy="456.25" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="881.5" y="460.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">6</text>
+<g class="node">
+<rect x="97.0" y="313.0" width="56" height="56" rx="10" fill="#5A6B86" filter="url(#sh)"/>
+<g transform="translate(97.0,313.0) scale(0.875)"><circle cx="32" cy="23" r="8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 48c2-10 8-14 16-14s14 4 16 14" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="125.0" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Usuários</text>
+</g>
+<g class="node">
+<rect x="258.5" y="313.0" width="56" height="56" rx="10" fill="#8C4FFF" filter="url(#sh)"/>
+<g transform="translate(258.5,313.0) scale(0.875)"><text x="32" y="39" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">53</text></g>
+<text x="286.5" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Route 53</text>
+</g>
+<g class="node">
+<rect x="445.49999999999994" y="313.0" width="56" height="56" rx="10" fill="#8C4FFF" filter="url(#sh)"/>
+<g transform="translate(445.49999999999994,313.0) scale(0.875)"><circle cx="20" cy="32" r="6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 32h22M26 29l20-12M26 35l20 12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 14l3 3-3 3M45 29l3 3-3 3M44 44l3 3-3 3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="473.49999999999994" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Application LB</text>
+</g>
+<g class="node">
+<rect x="659.5" y="303.0" width="56" height="56" rx="10" fill="#ED7100" opacity="0.42"/>
+<rect x="654.5" y="308.0" width="56" height="56" rx="10" fill="#ED7100" opacity="0.48"/>
+<rect x="649.5" y="313.0" width="56" height="56" rx="10" fill="#ED7100" filter="url(#sh)"/>
+<g transform="translate(649.5,313.0) scale(0.875)"><rect x="20" y="20" width="24" height="24" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="27" width="10" height="10" fill="#fff"/><path d="M26 14v6M26 44v6M14 26h6M44 26h6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 14v6M32 44v6M14 32h6M44 32h6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 14v6M38 44v6M14 38h6M44 38h6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="677.5" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">EC2 · API</text>
+<text x="677.5" y="401.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">stateless</text>
+</g>
+<g class="node">
+<rect x="853.5" y="313.0" width="56" height="56" rx="10" fill="#E7157B" filter="url(#sh)"/>
+<g transform="translate(853.5,313.0) scale(0.875)"><rect x="10" y="24" width="44" height="16" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 24v16M32 24v16M43 24v16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="881.5" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Amazon SQS</text>
+<text x="881.5" y="401.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">jobs + DLQ</text>
+</g>
+<g class="node">
+<rect x="1084.5" y="303.0" width="56" height="56" rx="10" fill="#ED7100" opacity="0.42"/>
+<rect x="1079.5" y="308.0" width="56" height="56" rx="10" fill="#ED7100" opacity="0.48"/>
+<rect x="1074.5" y="313.0" width="56" height="56" rx="10" fill="#ED7100" filter="url(#sh)"/>
+<g transform="translate(1074.5,313.0) scale(0.875)"><rect x="20" y="20" width="24" height="24" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="27" width="10" height="10" fill="#fff"/><path d="M26 14v6M26 44v6M14 26h6M44 26h6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 14v6M32 44v6M14 32h6M44 32h6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 14v6M38 44v6M14 38h6M44 38h6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1102.5" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">EC2 · Worker</text>
+<text x="1102.5" y="401.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">consome a fila</text>
+</g>
+<g class="node">
+<rect x="1287.0" y="313.0" width="56" height="56" rx="10" fill="#7AA116" filter="url(#sh)"/>
+<g transform="translate(1287.0,313.0) scale(0.875)"><ellipse cx="32" cy="20" rx="16" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 20l4 26c1 4 23 4 24 0l4-26" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1315.0" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Amazon S3</text>
+<text x="1315.0" y="401.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">arquivos gerados</text>
+</g>
+<g class="node">
+<rect x="649.5" y="153.7" width="56" height="56" rx="10" fill="#C925D1" filter="url(#sh)"/>
+<g transform="translate(649.5,153.7) scale(0.875)"><path d="M36 12L20 36h12l-4 16 16-24H32z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="677.5" y="226.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">ElastiCache Redis</text>
+<text x="677.5" y="241.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">sessão + cache</text>
+</g>
+<g class="node">
+<rect x="1074.5" y="515.5" width="56" height="56" rx="10" fill="#C925D1" filter="url(#sh)"/>
+<g transform="translate(1074.5,515.5) scale(0.875)"><ellipse cx="32" cy="18" rx="15" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18v28c0 7 30 7 30 0V18" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 27c0 7 30 7 30 0M17 36c0 7 30 7 30 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1102.5" y="588.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Amazon RDS</text>
+<text x="1102.5" y="603.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">Multi-AZ</text>
+</g>
+<g class="node">
+<rect x="853.5" y="515.5" width="56" height="56" rx="10" fill="#E7157B" filter="url(#sh)"/>
+<g transform="translate(853.5,515.5) scale(0.875)"><path d="M14 48h36M16 42l9-10 8 6 13-16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="22" r="2.5" fill="#fff"/></g>
+<text x="881.5" y="588.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">CloudWatch</text>
+<text x="881.5" y="603.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">escala pela fila</text>
+</g>
+<g class="node">
+<rect x="1287.0" y="515.5" width="56" height="56" rx="10" fill="#E7157B" filter="url(#sh)"/>
+<g transform="translate(1287.0,515.5) scale(0.875)"><path d="M36 12L20 36h12l-4 16 16-24H32z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1315.0" y="588.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">EventBridge Scheduler</text>
+<text x="1315.0" y="603.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">publica jobs agendados</text>
+</g>
+<text x="40" y="744.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#1B2533">Fluxo</text>
+<circle cx="50.0" cy="766.75" r="10" fill="#FF9900"/><text x="50.0" y="770.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">1</text><text x="68.0" y="770.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Cliente resolve o domínio</text>
+<circle cx="50.0" cy="790.75" r="10" fill="#FF9900"/><text x="50.0" y="794.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">2</text><text x="68.0" y="794.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">ALB distribui entre as instâncias da API</text>
+<circle cx="50.0" cy="814.75" r="10" fill="#FF9900"/><text x="50.0" y="818.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">3</text><text x="68.0" y="818.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">API responde rápido e enfileira o trabalho pesado</text>
+<circle cx="738.5" cy="766.75" r="10" fill="#FF9900"/><text x="738.5" y="770.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">4</text><text x="756.5" y="770.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Workers fazem long polling e processam em paralelo</text>
+<circle cx="738.5" cy="790.75" r="10" fill="#FF9900"/><text x="738.5" y="794.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">5</text><text x="756.5" y="794.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">API e workers compartilham o banco</text>
+<circle cx="738.5" cy="814.75" r="10" fill="#FF9900"/><text x="738.5" y="818.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">6</text><text x="756.5" y="818.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Alarme de profundidade da fila escala o ASG de workers</text>
+</svg>

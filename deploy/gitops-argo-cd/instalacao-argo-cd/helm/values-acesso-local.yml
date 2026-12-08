@@ -1,0 +1,10 @@
+# Acesso à interface web pelo Traefik do k3d (http://argocd.localhost:8080)
+configs:
+  params:
+    server.insecure: true   # o TLS fica a cargo do Ingress; em laboratório usamos só HTTP
+
+server:
+  ingress:
+    enabled: true
+    ingressClassName: traefik
+    hostname: argocd.localhost

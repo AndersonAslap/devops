@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="825" viewBox="0 0 1296 825" role="img" aria-label="Monolito Serverless (&quot;Lambdalith&quot;)">
+<defs>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1B2533" flood-opacity=".22"/></filter>
+<marker id="a3D4A5F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3D4A5F"/></marker><marker id="s3D4A5F" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#3D4A5F"/></marker>
+<marker id="a7AA116" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7AA116"/></marker><marker id="s7AA116" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#7AA116"/></marker>
+<marker id="aC925D1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C925D1"/></marker><marker id="sC925D1" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#C925D1"/></marker>
+<marker id="aE7157B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#E7157B"/></marker><marker id="sE7157B" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#E7157B"/></marker>
+<linearGradient id="hdr" x1="0" x2="1"><stop offset="0" stop-color="#232F3E"/><stop offset="1" stop-color="#3B4A63"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1296" height="825" rx="16" fill="#FBFCFE" stroke="#D5DBE5"/>
+<rect x="0" y="0" width="1296" height="78" rx="16" fill="url(#hdr)"/>
+<rect x="0" y="60" width="1296" height="18" fill="#3B4A63" opacity="0"/>
+<rect x="0" y="74" width="1296" height="4" fill="#FF9900"/>
+<text x="40" y="36" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">Monolito Serverless (&quot;Lambdalith&quot;)</text>
+<text x="40" y="60" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D3E3">Toda a API em uma única função Lambda atrás do API Gateway — framework web + adapter (Mangum, Lambda Web Adapter, serverless-http)</text>
+<rect x="1058.3" y="22" width="197.20000000000002" height="30" rx="15" fill="#FF9900"/><text x="1156.9" y="42" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#1B2533">BACKEND · MONOLITO</text>
+<g class="group">
+<rect x="363.0" y="110" width="892.5" height="533.25" rx="10" fill="#FFFFFF" stroke="#232F3E" stroke-width="1.6"/>
+<rect x="363.0" y="110" width="30" height="30" rx="8" fill="#232F3E"/>
+<g transform="translate(364.0,111) scale(0.4375)"><path d="M20 44a10 10 0 0 1 0-20 13 13 0 0 1 25 2 9 9 0 0 1-1 18z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="32" width="10" height="8" fill="#fff"/></g>
+<text x="403.0" y="130" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#232F3E">AWS Cloud</text>
+</g>
+<g class="group">
+<rect x="380.0" y="143.75" width="858.5" height="486.0" rx="10" fill="none" stroke="#00A4A6" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="380.0" y="143.75" width="30" height="30" rx="8" fill="#00A4A6"/>
+<g transform="translate(381.0,144.75) scale(0.4375)"><circle cx="32" cy="32" r="16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="32" cy="32" rx="7" ry="16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 32h32M18 24h28M18 40h28" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="420.0" y="163.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#00A4A6">Região</text>
+</g>
+<g class="group">
+<rect x="796.5" y="184.25" width="425.0" height="270.0" rx="10" fill="none" stroke="#8C4FFF" stroke-width="1.6"/>
+<rect x="796.5" y="184.25" width="30" height="30" rx="8" fill="#8C4FFF"/>
+<g transform="translate(797.5,185.25) scale(0.4375)"><path d="M20 44a10 10 0 0 1 0-20 13 13 0 0 1 25 2 9 9 0 0 1-1 18z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="32" width="10" height="8" fill="#fff"/></g>
+<text x="836.5" y="204.25" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#8C4FFF">VPC (opcional — só se usar RDS)</text>
+</g>
+<g class="group">
+<rect x="813.5" y="220.7" width="391.0" height="222.75000000000006" rx="10" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6"/>
+<rect x="813.5" y="220.7" width="30" height="30" rx="8" fill="#00A4A6"/>
+<g transform="translate(814.5,221.7) scale(0.4375)"><rect x="18" y="28" width="28" height="22" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 28v-6a8 8 0 0 1 16 0v6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="39" r="2.5" fill="#fff"/></g>
+<text x="853.5" y="240.7" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#147EBA">Subnet privada</text>
+</g>
+<path d="M161.0 341.0 L250.5 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="205.75" cy="341.0" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="205.75" y="345.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">1</text>
+<path d="M322.5 341.0 L446.0 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="384.25" cy="341.0" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="384.25" y="345.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">2</text>
+<path d="M518.0 341.0 L650.0 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="584.0" cy="341.0" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="584.0" y="345.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">3</text>
+<path d="M722.0 341.0 L888.0 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="805.0" cy="341.0" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="805.0" y="345.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">4</text>
+<path d="M960.0 341.0 L1083.5 341.0" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<path d="M686.0 305.0 L686.0 253.8" fill="none" stroke="#C925D1" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#aC925D1)"/>
+<path d="M686.0 407.0 L686.0 498.8" fill="none" stroke="#7AA116" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a7AA116)"/>
+<path d="M161.0 536.8 L446.0 536.8" fill="none" stroke="#3D4A5F" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a3D4A5F)"/>
+<circle cx="303.5" cy="536.75" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="303.5" y="540.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">5</text>
+<path d="M482.0 500.8 L482.0 409.0" fill="none" stroke="#E7157B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#aE7157B)"/>
+<rect x="426.0" y="444.875" width="112" height="20" rx="10" fill="#fff" stroke="#E7157B" stroke-width="1"/>
+<text x="482.0" y="458.875" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#E7157B">atualiza stack</text>
+<g class="node">
+<rect x="97.0" y="313.0" width="56" height="56" rx="10" fill="#5A6B86" filter="url(#sh)"/>
+<g transform="translate(97.0,313.0) scale(0.875)"><circle cx="32" cy="23" r="8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 48c2-10 8-14 16-14s14 4 16 14" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="125.0" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Usuários</text>
+</g>
+<g class="node">
+<rect x="258.5" y="313.0" width="56" height="56" rx="10" fill="#8C4FFF" filter="url(#sh)"/>
+<g transform="translate(258.5,313.0) scale(0.875)"><text x="32" y="39" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">53</text></g>
+<text x="286.5" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Route 53</text>
+</g>
+<g class="node">
+<rect x="454.0" y="313.0" width="56" height="56" rx="10" fill="#E7157B" filter="url(#sh)"/>
+<g transform="translate(454.0,313.0) scale(0.875)"><text x="32" y="39" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#fff">&lt;/&gt;</text></g>
+<text x="482.0" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">API Gateway</text>
+<text x="482.0" y="401.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">HTTP API · /{proxy+}</text>
+</g>
+<g class="node">
+<rect x="658.0" y="313.0" width="56" height="56" rx="10" fill="#ED7100" filter="url(#sh)"/>
+<g transform="translate(658.0,313.0) scale(0.875)"><text x="32" y="43" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">λ</text></g>
+<text x="686.0" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Lambda: api</text>
+<text x="686.0" y="401.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">monolito inteiro</text>
+</g>
+<g class="node">
+<rect x="896.0" y="313.0" width="56" height="56" rx="10" fill="#C925D1" filter="url(#sh)"/>
+<g transform="translate(896.0,313.0) scale(0.875)"><ellipse cx="32" cy="18" rx="15" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18v28c0 7 30 7 30 0V18" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 27c0 7 30 7 30 0M17 36c0 7 30 7 30 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="924.0" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">RDS Proxy</text>
+<text x="924.0" y="401.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">pool de conexões</text>
+</g>
+<g class="node">
+<rect x="1091.5" y="313.0" width="56" height="56" rx="10" fill="#C925D1" filter="url(#sh)"/>
+<g transform="translate(1091.5,313.0) scale(0.875)"><ellipse cx="32" cy="18" rx="15" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18v28c0 7 30 7 30 0V18" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 27c0 7 30 7 30 0M17 36c0 7 30 7 30 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1119.5" y="386.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Aurora Serverless v2</text>
+</g>
+<g class="node">
+<rect x="658.0" y="157.75" width="56" height="56" rx="10" fill="#C925D1" filter="url(#sh)"/>
+<g transform="translate(658.0,157.75) scale(0.875)"><ellipse cx="32" cy="18" rx="15" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18v28c0 7 30 7 30 0V18" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 26l-6 10h8l-6 10" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686.0" y="230.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">DynamoDB</text>
+<text x="686.0" y="245.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">alternativa sem VPC</text>
+</g>
+<g class="node">
+<rect x="658.0" y="508.75" width="56" height="56" rx="10" fill="#7AA116" filter="url(#sh)"/>
+<g transform="translate(658.0,508.75) scale(0.875)"><ellipse cx="32" cy="20" rx="16" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 20l4 26c1 4 23 4 24 0l4-26" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686.0" y="581.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">S3</text>
+<text x="686.0" y="596.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">uploads / arquivos</text>
+</g>
+<g class="node">
+<rect x="454.0" y="508.75" width="56" height="56" rx="10" fill="#E7157B" filter="url(#sh)"/>
+<g transform="translate(454.0,508.75) scale(0.875)"><path d="M10 32h10M26 32h12M44 32h10M50 28l4 4-4 4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="32" r="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="41" cy="32" r="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 22v-4M41 42v4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="482.0" y="581.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">CloudFormation</text>
+<text x="482.0" y="596.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">versão + alias</text>
+</g>
+<g class="node">
+<rect x="97.0" y="508.75" width="56" height="56" rx="10" fill="#24292F" filter="url(#sh)"/>
+<g transform="translate(97.0,508.75) scale(0.875)"><path d="M10 32h10M26 32h12M44 32h10M50 28l4 4-4 4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="32" r="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="41" cy="32" r="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 22v-4M41 42v4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="125.0" y="581.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">SAM / CDK / Serverless</text>
+<text x="125.0" y="596.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">deploy via CloudFormation</text>
+</g>
+<g class="node">
+<rect x="896.0" y="508.75" width="56" height="56" rx="10" fill="#DD344C" filter="url(#sh)"/>
+<g transform="translate(896.0,508.75) scale(0.875)"><circle cx="23" cy="32" r="8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 32h20M44 32v7M50 32v5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="924.0" y="581.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Secrets Manager</text>
+</g>
+<g class="node">
+<rect x="1091.5" y="508.75" width="56" height="56" rx="10" fill="#E7157B" filter="url(#sh)"/>
+<g transform="translate(1091.5,508.75) scale(0.875)"><path d="M14 48h36M16 42l9-10 8 6 13-16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="22" r="2.5" fill="#fff"/></g>
+<text x="1119.5" y="581.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">CloudWatch</text>
+<text x="1119.5" y="596.75" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">logs + X-Ray</text>
+</g>
+<text x="40" y="677.25" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#1B2533">Fluxo</text>
+<circle cx="50.0" cy="699.25" r="10" fill="#FF9900"/><text x="50.0" y="703.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">1</text><text x="68.0" y="703.25" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">DNS (domínio customizado) aponta para o API Gateway</text>
+<circle cx="50.0" cy="723.25" r="10" fill="#FF9900"/><text x="50.0" y="727.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">2</text><text x="68.0" y="727.25" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">API Gateway valida, aplica throttling e chama a Lambda</text>
+<circle cx="50.0" cy="747.25" r="10" fill="#FF9900"/><text x="50.0" y="751.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">3</text><text x="68.0" y="751.25" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Lambda roteia internamente (Express/FastAPI/Spring)</text>
+<circle cx="657.75" cy="699.25" r="10" fill="#FF9900"/><text x="657.75" y="703.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">4</text><text x="675.75" y="703.25" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Conexões ao banco passam pelo RDS Proxy</text>
+<circle cx="657.75" cy="723.25" r="10" fill="#FF9900"/><text x="657.75" y="727.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">5</text><text x="675.75" y="727.25" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Deploy: empacota código, publica versão e move o alias (canary)</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="778" viewBox="0 0 1100 778" role="img" aria-label="Frontend no Amazon S3 (Static Website Hosting)">
+<defs>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1B2533" flood-opacity=".22"/></filter>
+<marker id="a3D4A5F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3D4A5F"/></marker><marker id="s3D4A5F" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#3D4A5F"/></marker>
+<linearGradient id="hdr" x1="0" x2="1"><stop offset="0" stop-color="#232F3E"/><stop offset="1" stop-color="#3B4A63"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1100" height="778" rx="16" fill="#FBFCFE" stroke="#D5DBE5"/>
+<rect x="0" y="0" width="1100" height="78" rx="16" fill="url(#hdr)"/>
+<rect x="0" y="60" width="1100" height="18" fill="#3B4A63" opacity="0"/>
+<rect x="0" y="74" width="1100" height="4" fill="#FF9900"/>
+<text x="40" y="36" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">Frontend no Amazon S3 (Static Website Hosting)</text>
+<text x="40" y="60" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D3E3">A forma mais simples e barata — o bucket vira um servidor web. Sem HTTPS próprio: para produção, use CloudFront</text>
+<rect x="853.4" y="22" width="206.6" height="30" rx="15" fill="#FF9900"/><text x="956.7" y="42" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#1B2533">FRONTEND · MONOLITO</text>
+<g class="group">
+<rect x="363.0" y="110" width="697.0" height="486.0" rx="10" fill="#FFFFFF" stroke="#232F3E" stroke-width="1.6"/>
+<rect x="363.0" y="110" width="30" height="30" rx="8" fill="#232F3E"/>
+<g transform="translate(364.0,111) scale(0.4375)"><path d="M20 44a10 10 0 0 1 0-20 13 13 0 0 1 25 2 9 9 0 0 1-1 18z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="32" width="10" height="8" fill="#fff"/></g>
+<text x="403.0" y="130" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#232F3E">AWS Cloud</text>
+</g>
+<g class="group">
+<rect x="380.0" y="143.75" width="663.0" height="438.75" rx="10" fill="none" stroke="#00A4A6" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="380.0" y="143.75" width="30" height="30" rx="8" fill="#00A4A6"/>
+<g transform="translate(381.0,144.75) scale(0.4375)"><circle cx="32" cy="32" r="16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="32" cy="32" rx="7" ry="16" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 32h32M18 24h28M18 40h28" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="420.0" y="163.75" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#00A4A6">Região</text>
+</g>
+<path d="M161.0 327.5 L250.5 327.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="205.75" cy="327.5" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="205.75" y="331.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">1</text>
+<path d="M322.5 327.5 L531.0 327.5" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="426.75" cy="327.5" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="426.75" y="331.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">2</text>
+<path d="M567.0 291.5 L567.0 226.2 L803.0 226.2" fill="none" stroke="#3D4A5F" stroke-width="2" marker-end="url(#a3D4A5F)"/>
+<circle cx="685.0" cy="226.25" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="685.0" y="230.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">3</text>
+<path d="M567.0 393.5 L567.0 415.2 L803.0 415.2" fill="none" stroke="#3D4A5F" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a3D4A5F)"/>
+<circle cx="685.0" cy="415.25" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="685.0" y="419.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">4</text>
+<path d="M161.0 516.5 L531.0 516.5" fill="none" stroke="#3D4A5F" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a3D4A5F)"/>
+<circle cx="346.0" cy="516.5" r="11" fill="#FF9900" stroke="#fff" stroke-width="2"/>
+<text x="346.0" y="520.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1B2533">5</text>
+<path d="M567.0 480.5 L567.0 395.5" fill="none" stroke="#3D4A5F" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a3D4A5F)"/>
+<g class="node">
+<rect x="97.0" y="299.5" width="56" height="56" rx="10" fill="#5A6B86" filter="url(#sh)"/>
+<g transform="translate(97.0,299.5) scale(0.875)"><rect x="12" y="16" width="40" height="32" rx="4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 25h40" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="20.5" r="1.4" fill="#fff"/><circle cx="22" cy="20.5" r="1.4" fill="#fff"/></g>
+<text x="125.0" y="372.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Navegador</text>
+</g>
+<g class="node">
+<rect x="258.5" y="299.5" width="56" height="56" rx="10" fill="#8C4FFF" filter="url(#sh)"/>
+<g transform="translate(258.5,299.5) scale(0.875)"><text x="32" y="39" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">53</text></g>
+<text x="286.5" y="372.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Route 53</text>
+<text x="286.5" y="387.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">CNAME/alias</text>
+</g>
+<g class="node">
+<rect x="539.0" y="299.5" width="56" height="56" rx="10" fill="#7AA116" filter="url(#sh)"/>
+<g transform="translate(539.0,299.5) scale(0.875)"><ellipse cx="32" cy="20" rx="16" ry="5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 20l4 26c1 4 23 4 24 0l4-26" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="567.0" y="372.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">Bucket app.empresa.com</text>
+<text x="567.0" y="387.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">website endpoint (HTTP)</text>
+</g>
+<g class="node">
+<rect x="811.0" y="198.25" width="56" height="56" rx="10" fill="#7AA116" filter="url(#sh)"/>
+<g transform="translate(811.0,198.25) scale(0.875)"><path d="M20 14h16l8 8v28H20z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 14v8h8M25 32h14M25 39h14" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="839.0" y="271.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">index.html</text>
+<text x="839.0" y="286.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">IndexDocument</text>
+</g>
+<g class="node">
+<rect x="811.0" y="387.25" width="56" height="56" rx="10" fill="#7AA116" filter="url(#sh)"/>
+<g transform="translate(811.0,387.25) scale(0.875)"><path d="M20 14h16l8 8v28H20z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 14v8h8M25 32h14M25 39h14" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="839.0" y="460.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">index.html</text>
+<text x="839.0" y="475.25" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">ErrorDocument (SPA)</text>
+</g>
+<g class="node">
+<rect x="97.0" y="488.5" width="56" height="56" rx="10" fill="#24292F" filter="url(#sh)"/>
+<g transform="translate(97.0,488.5) scale(0.875)"><circle cx="22" cy="18" r="4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="46" r="4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="42" cy="26" r="4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 22v20M42 30c0 8-20 6-20 12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="125.0" y="561.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">GitHub Actions</text>
+</g>
+<g class="node">
+<rect x="539.0" y="488.5" width="56" height="56" rx="10" fill="#232F3E" filter="url(#sh)"/>
+<g transform="translate(539.0,488.5) scale(0.875)"><rect x="12" y="16" width="40" height="32" rx="3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 26l7 6-7 6M30 39h12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="567.0" y="561.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="650" fill="#1B2533">aws s3 sync</text>
+<text x="567.0" y="576.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5A6B86">--delete</text>
+</g>
+<text x="40" y="630.0" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#1B2533">Fluxo</text>
+<circle cx="50.0" cy="652.0" r="10" fill="#FF9900"/><text x="50.0" y="656.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">1</text><text x="68.0" y="656.0" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Domínio = nome do bucket (CNAME para o website endpoint)</text>
+<circle cx="50.0" cy="676.0" r="10" fill="#FF9900"/><text x="50.0" y="680.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">2</text><text x="68.0" y="680.0" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Requisição HTTP chega ao endpoint de website do bucket</text>
+<circle cx="50.0" cy="700.0" r="10" fill="#FF9900"/><text x="50.0" y="704.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">3</text><text x="68.0" y="704.0" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Objeto existe → é devolvido</text>
+<circle cx="560.0" cy="652.0" r="10" fill="#FF9900"/><text x="560.0" y="656.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">4</text><text x="578.0" y="656.0" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">Rota da SPA não existe → ErrorDocument (status 404!)</text>
+<circle cx="560.0" cy="676.0" r="10" fill="#FF9900"/><text x="560.0" y="680.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1B2533">5</text><text x="578.0" y="680.0" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#33404F">CI faz build e sincroniza a pasta dist/</text>
+</svg>

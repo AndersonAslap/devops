@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e8449"/></marker>
+  </defs>
+  <rect width="1000" height="470" fill="#fff"/>
+
+  <!-- Linha 1 -->
+  <text x="20" y="28" font-size="17" font-weight="bold" fill="#c0392b">1) CI/CD tradicional: a pipeline EMPURRA (push) o deploy</text>
+  <g stroke="#444" stroke-width="1.5" fill="#f4f6f7">
+    <rect x="20" y="50" width="100" height="56" rx="8"/>
+    <rect x="165" y="50" width="120" height="56" rx="8" fill="#fdebd0"/>
+    <rect x="330" y="50" width="110" height="56" rx="8" fill="#d6eaf8"/>
+    <rect x="485" y="50" width="130" height="56" rx="8" fill="#e8daef"/>
+    <rect x="660" y="50" width="110" height="56" rx="8" fill="#d6eaf8"/>
+    <rect x="815" y="50" width="165" height="56" rx="8" fill="#d5f5e3"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="70" y="83">Dev</text>
+    <text x="225" y="83">Repositório Git</text>
+    <text x="385" y="83">Pipeline CI</text>
+    <text x="550" y="77">Release</text>
+    <text x="550" y="95" font-size="12">(imagem Docker)</text>
+    <text x="715" y="83">Pipeline CD</text>
+    <text x="897" y="83">Kubernetes</text>
+  </g>
+  <g stroke="#444" stroke-width="1.8" marker-end="url(#a)">
+    <line x1="120" y1="78" x2="163" y2="78"/>
+    <line x1="285" y1="78" x2="328" y2="78"/>
+    <line x1="440" y1="78" x2="483" y2="78"/>
+    <line x1="615" y1="78" x2="658" y2="78"/>
+  </g>
+  <line x1="770" y1="78" x2="813" y2="78" stroke="#c0392b" stroke-width="2.5" marker-end="url(#r)"/>
+  <text x="70" y="128" font-size="12" fill="#555">commit</text>
+  <text x="297" y="70" font-size="11" fill="#555">dispara</text>
+  <text x="790" y="132" text-anchor="middle" font-size="13" fill="#c0392b">deploy direto no cluster</text>
+  <text x="500" y="160" text-anchor="middle" font-size="13" fill="#c0392b">&#10007; A pipeline guarda as credenciais do cluster   &#10007; Para reverificar o ambiente, é preciso rodar a pipeline de novo</text>
+
+  <line x1="20" y1="190" x2="980" y2="190" stroke="#ccc" stroke-dasharray="6 5"/>
+
+  <!-- Linha 2 -->
+  <text x="20" y="222" font-size="17" font-weight="bold" fill="#1e8449">2) Com GitOps: a pipeline ATUALIZA O GIT e o agente PUXA (pull)</text>
+  <g stroke="#444" stroke-width="1.5" fill="#f4f6f7">
+    <rect x="20" y="250" width="90" height="56" rx="8"/>
+    <rect x="145" y="250" width="110" height="56" rx="8" fill="#fdebd0"/>
+    <rect x="290" y="250" width="100" height="56" rx="8" fill="#d6eaf8"/>
+    <rect x="425" y="250" width="120" height="56" rx="8" fill="#e8daef"/>
+    <rect x="580" y="250" width="100" height="56" rx="8" fill="#d6eaf8"/>
+    <rect x="715" y="250" width="130" height="56" rx="8" fill="#fcf3cf" stroke="#1e8449" stroke-width="2.5"/>
+    <rect x="715" y="380" width="265" height="70" rx="10" fill="#d5f5e3" stroke="#1e8449" stroke-width="2"/>
+    <rect x="735" y="400" width="110" height="38" rx="6" fill="#fff" stroke="#1e8449"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="65" y="283">Dev</text>
+    <text x="200" y="283">Repo (app)</text>
+    <text x="340" y="283">Pipeline CI</text>
+    <text x="485" y="277">Release</text>
+    <text x="485" y="295" font-size="12">(imagem Docker)</text>
+    <text x="630" y="283">Pipeline CD</text>
+    <text x="780" y="272" font-weight="bold">Repo Git</text>
+    <text x="780" y="292" font-size="12">(manifestos)</text>
+    <text x="790" y="425" font-size="12" font-weight="bold">Argo CD</text>
+    <text x="915" y="410" font-weight="bold">Kubernetes</text>
+    <text x="915" y="430" font-size="12">(agente roda aqui dentro)</text>
+  </g>
+  <g stroke="#444" stroke-width="1.8" marker-end="url(#a)">
+    <line x1="110" y1="278" x2="143" y2="278"/>
+    <line x1="255" y1="278" x2="288" y2="278"/>
+    <line x1="390" y1="278" x2="423" y2="278"/>
+    <line x1="545" y1="278" x2="578" y2="278"/>
+  </g>
+  <line x1="680" y1="278" x2="713" y2="278" stroke="#1e8449" stroke-width="2.5" marker-end="url(#g)"/>
+  <text x="697" y="244" text-anchor="middle" font-size="11" fill="#1e8449">commit</text>
+  <!-- Argo pull -->
+  <path d="M790 306 L790 376" stroke="#1e8449" stroke-width="2.5" fill="none" marker-end="url(#g)" stroke-dasharray="0"/>
+  <text x="800" y="345" font-size="13" fill="#1e8449">Argo CD faz pull e</text>
+  <text x="800" y="362" font-size="13" fill="#1e8449">aplica (apply) sempre</text>
+  <text x="400" y="360" font-size="13" fill="#1e8449">&#10003; Credenciais ficam dentro do cluster</text>
+  <text x="400" y="384" font-size="13" fill="#1e8449">&#10003; Reconciliação contínua: desvios voltam ao estado do Git</text>
+  <text x="400" y="408" font-size="13" fill="#1e8449">&#10003; A pipeline continua existindo, só muda o último passo</text>
+</svg>
